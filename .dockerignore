@@ -1,0 +1,11 @@
+.git
+.gitignore
+.venv
+venv
+__pycache__
+*.py[cod]
+data/raw_cache
+.vscode
+.idea
+Thumbs.db
+.DS_Store

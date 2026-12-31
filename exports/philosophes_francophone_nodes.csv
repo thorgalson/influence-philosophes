@@ -1,0 +1,434 @@
+﻿Id,Label,Annee_Naissance,Annee_Deces,Epoque,Degre_Total,Influences_Exercees,Influences_Recues,PageRank,Communaute,Pays,Mouvements,URL_Wikipedia
+Q184226,Gilles Deleuze,1925,1995,XXe–XXIe siècles,28,12,16,0.006922,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",France,matérialisme | philosophie continentale | post-structuralisme | philosophie occidentale,https://fr.wikipedia.org/wiki/Gilles_Deleuze
+Q42156,Henri Bergson,1859,1941,XIXe siècle,25,16,9,0.018405,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,philosophie continentale,https://fr.wikipedia.org/wiki/Henri_Bergson
+Q184169,Louis Althusser,1918,1990,XXe–XXIe siècles,19,11,8,0.004689,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,marxisme | structuralisme | marxisme structurel,https://fr.wikipedia.org/wiki/Louis_Althusser
+Q130631,Jacques Derrida,1930,2004,XXe–XXIe siècles,18,9,9,0.004242,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,déconstruction | post-structuralisme,https://fr.wikipedia.org/wiki/Jacques_Derrida
+Q44272,Michel Foucault,1926,1984,XXe–XXIe siècles,18,7,11,0.003243,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,athéisme | philosophie continentale | post-structuralisme,https://fr.wikipedia.org/wiki/Michel_Foucault
+Q433741,Georges Canguilhem,1904,1995,XXe–XXIe siècles,17,10,7,0.005049,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,épistémologie historique,https://fr.wikipedia.org/wiki/Georges_Canguilhem
+Q9047,Gottfried Wilhelm Leibniz,1646,1716,Époque moderne (XVIe–XVIIIe),17,9,8,0.007040,"Rationalisme (René Descartes, Marin Mersenne)",électorat de Saxe,rationalisme,https://fr.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz
+Q9191,René Descartes,1596,1650,Époque moderne (XVIe–XVIIIe),17,15,2,0.047514,"Rationalisme (René Descartes, Marin Mersenne)",France,rationalisme,https://fr.wikipedia.org/wiki/Ren%C3%A9_Descartes
+Q35802,Baruch Spinoza,1632,1677,Époque moderne (XVIe–XVIIIe),16,14,2,0.010927,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",Provinces-Unies,rationalisme | philosophie occidentale,https://fr.wikipedia.org/wiki/Baruch_Spinoza
+Q1290,Blaise Pascal,1623,1662,Époque moderne (XVIe–XVIIIe),15,13,2,0.014937,"Rationalisme (René Descartes, Marin Mersenne)",royaume de France,,https://fr.wikipedia.org/wiki/Blaise_Pascal
+Q9364,Jean-Paul Sartre,1905,1980,XXe–XXIe siècles,15,14,1,0.015192,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,athéisme | marxisme | existentialisme | philosophie continentale,https://fr.wikipedia.org/wiki/Jean-Paul_Sartre
+Q212639,Maurice Merleau-Ponty,1908,1961,XXe–XXIe siècles,14,10,4,0.006604,"Structuralisme (Maurice Merleau-Ponty, Simone Weil)",France,structuralisme | phénoménologie,https://fr.wikipedia.org/wiki/Maurice_Merleau-Ponty
+Q275003,Alain,1868,1951,XIXe siècle,13,9,4,0.007609,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/Alain_(philosophe)
+Q128126,Claude Lévi-Strauss,1908,2009,XXe–XXIe siècles,12,11,1,0.006179,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",Belgique | France,,https://fr.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss
+Q270800,Gaston Bachelard,1884,1962,XIXe siècle,12,11,1,0.006979,"Épistémologie historique (Gaston Bachelard, Abel Rey)",France,épistémologie historique,https://fr.wikipedia.org/wiki/Gaston_Bachelard
+Q951066,Léon Brunschvicg,1869,1944,XIXe siècle,11,7,4,0.009837,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/L%C3%A9on_Brunschvicg
+Q160640,Raymond Aron,1905,1983,XXe–XXIe siècles,11,5,6,0.002535,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/Raymond_Aron
+Q12718,Auguste Comte,1798,1857,XIXe siècle,10,8,2,0.010077,"Positivisme (Auguste Comte, Émile Durkheim)",France,positivisme,https://fr.wikipedia.org/wiki/Auguste_Comte
+Q15948,Émile Durkheim,1858,1917,XIXe siècle,10,7,3,0.009827,"Positivisme (Auguste Comte, Émile Durkheim)",France,,https://fr.wikipedia.org/wiki/%C3%89mile_Durkheim
+Q156268,Pierre Bourdieu,1930,2002,XXe–XXIe siècles,10,0,10,0.000980,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,,https://fr.wikipedia.org/wiki/Pierre_Bourdieu
+Q434346,Victor Cousin,1792,1867,XIXe siècle,10,7,3,0.017241,"Romantisme (Victor Cousin, Étienne Bonnot de Condillac)",France,,https://fr.wikipedia.org/wiki/Victor_Cousin
+Q153034,Emmanuel Levinas,1906,1995,XXe–XXIe siècles,10,8,2,0.016404,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",Lituanie | France,,https://fr.wikipedia.org/wiki/Emmanuel_Levinas
+Q207359,Georges Bataille,1897,1962,XIXe siècle,10,6,4,0.003056,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,philosophie continentale | irrationalisme,https://fr.wikipedia.org/wiki/Georges_Bataille
+Q3172934,Jean Lacroix,1900,1986,XXe–XXIe siècles,9,2,7,0.002311,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,personnalisme,https://fr.wikipedia.org/wiki/Jean_Lacroix_(philosophe)
+Q30143889,Pierre Raymond,1942,2014,XXe–XXIe siècles,9,0,9,0.000980,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/Pierre_Raymond
+Q6527,Jean-Jacques Rousseau,1712,1778,Époque moderne (XVIe–XVIIIe),9,9,0,0.006538,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",République de Genève,musique baroque | philosophie des Lumières,https://fr.wikipedia.org/wiki/Jean-Jacques_Rousseau
+Q247016,André Comte-Sponville,1952,,XXe–XXIe siècles,8,0,8,0.000980,"Rationalisme (René Descartes, Marin Mersenne)",France,athéisme | matérialisme | humanisme,https://fr.wikipedia.org/wiki/Andr%C3%A9_Comte-Sponville
+Q503017,Jean-Luc Nancy,1940,2021,XXe–XXIe siècles,8,3,5,0.003063,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,phénoménologie,https://fr.wikipedia.org/wiki/Jean-Luc_Nancy
+Q5749,Pierre-Joseph Proudhon,1809,1865,XIXe siècle,8,4,4,0.003627,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",Belgique | France,,https://fr.wikipedia.org/wiki/Pierre-Joseph_Proudhon
+Q354504,Alexandre Kojève,1902,1968,XXe–XXIe siècles,8,6,2,0.006033,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France | Empire russe | apatride,philosophie continentale,https://fr.wikipedia.org/wiki/Alexandre_Koj%C3%A8ve
+Q1345582,Gilbert Simondon,1924,1989,XXe–XXIe siècles,7,5,2,0.002927,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://fr.wikipedia.org/wiki/Gilbert_Simondon
+Q179109,Roland Barthes,1915,1980,XXe–XXIe siècles,7,4,3,0.002190,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,structuralisme,https://fr.wikipedia.org/wiki/Roland_Barthes
+Q311005,Alain Badiou,1937,,XXe–XXIe siècles,7,3,4,0.002257,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",France,,https://fr.wikipedia.org/wiki/Alain_Badiou
+Q7243,Léon Tolstoï,1828,1910,XIXe siècle,7,4,3,0.003024,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",Empire russe,réalisme,https://fr.wikipedia.org/wiki/L%C3%A9on_Tolsto%C3%AF
+Q728489,Vladimir Jankélévitch,1903,1985,XXe–XXIe siècles,7,6,1,0.003725,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/Vladimir_Jank%C3%A9l%C3%A9vitch
+Q182847,Jean Baudrillard,1929,2007,XXe–XXIe siècles,6,1,5,0.001235,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,post-structuralisme | décroissance | philosophie occidentale,https://fr.wikipedia.org/wiki/Jean_Baudrillard
+Q314189,Léon Chestov,1866,1938,XIXe siècle,6,3,3,0.002283,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",Suisse | France | république socialiste fédérative soviétique de Russie,philosophie occidentale | existentialisme chrétien,https://fr.wikipedia.org/wiki/L%C3%A9on_Chestov
+Q47208,Louis-Claude de Saint-Martin,1743,1803,Époque moderne (XVIe–XVIIIe),6,3,3,0.002854,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",France,franc-maçonnerie | mystique,https://fr.wikipedia.org/wiki/Louis-Claude_de_Saint-Martin
+Q9068,Voltaire,1694,1778,Époque moderne (XVIe–XVIIIe),6,3,3,0.002384,"Rationalisme (René Descartes, Marin Mersenne)",royaume de France,siècle des Lumières | libre-pensée | déisme,https://fr.wikipedia.org/wiki/Voltaire
+Q822727,Bernard Stiegler,1952,2020,XXe–XXIe siècles,6,1,5,0.001258,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://fr.wikipedia.org/wiki/Bernard_Stiegler
+Q322922,Jacques Ellul,1912,1994,XXe–XXIe siècles,6,1,5,0.001501,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,décroissance | personnalisme,https://fr.wikipedia.org/wiki/Jacques_Ellul
+Q274969,Émile Boutroux,1845,1921,XIXe siècle,6,4,2,0.008140,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/%C3%89mile_Boutroux
+Q158030,Cornelius Castoriadis,1922,1997,XXe–XXIe siècles,6,2,4,0.001503,"Épistémologie historique (Gaston Bachelard, Abel Rey)",Grèce | France,,https://fr.wikipedia.org/wiki/Cornelius_Castoriadis
+Q352465,Félix Guattari,1930,1992,XXe–XXIe siècles,6,5,1,0.002667,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",France,,https://fr.wikipedia.org/wiki/F%C3%A9lix_Guattari
+Q2839759,Alphonse Darlu,1849,1921,XIXe siècle,6,5,1,0.005986,"Rationalisme (René Descartes, Marin Mersenne)",France,,https://fr.wikipedia.org/wiki/Alphonse_Darlu
+Q309818,Nicolas Malebranche,1638,1715,Époque moderne (XVIe–XVIIIe),6,5,1,0.010167,"Rationalisme (René Descartes, Marin Mersenne)",France,occasionnalisme,https://fr.wikipedia.org/wiki/Nicolas_Malebranche
+Q34670,Albert Camus,1913,1960,XXe–XXIe siècles,6,2,4,0.001767,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,philosophie continentale,https://fr.wikipedia.org/wiki/Albert_Camus
+Q540407,Jean Hyppolite,1907,1968,XXe–XXIe siècles,6,4,2,0.002497,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,postmodernisme,https://fr.wikipedia.org/wiki/Jean_Hyppolite
+Q45723,Jacques Maritain,1882,1973,XIXe siècle,6,5,1,0.004035,"Droits humains (Jacques Maritain, Henry Corbin)",France,droits humains | démocratie chrétienne | humanisme chrétien | personnalisme communautaire,https://fr.wikipedia.org/wiki/Jacques_Maritain
+Q380443,Alain Finkielkraut,1949,,XXe–XXIe siècles,5,0,5,0.000980,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",Pologne | France,Nouveaux philosophes,https://fr.wikipedia.org/wiki/Alain_Finkielkraut
+Q5515822,Gabriel Rockhill,1972,,XXe–XXIe siècles,5,0,5,0.000980,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",États-Unis,,https://fr.wikipedia.org/wiki/Gabriel_Rockhill
+Q294344,Emmanuel-Joseph Sieyès,1748,1836,Époque moderne (XVIe–XVIIIe),5,0,5,0.000980,"Romantisme (Victor Cousin, Étienne Bonnot de Condillac)",France,siècle des Lumières,https://fr.wikipedia.org/wiki/Emmanuel-Joseph_Siey%C3%A8s
+Q1479519,Félix Ravaisson,1813,1900,XIXe siècle,5,4,1,0.013471,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/F%C3%A9lix_Ravaisson
+Q157309,Simone Weil,1909,1943,XXe–XXIe siècles,5,5,0,0.003125,"Structuralisme (Maurice Merleau-Ponty, Simone Weil)",France,,https://fr.wikipedia.org/wiki/Simone_Weil
+Q3592370,Étienne Tassin,1955,2018,XXe–XXIe siècles,5,0,5,0.000980,"Structuralisme (Maurice Merleau-Ponty, Simone Weil)",France,,https://fr.wikipedia.org/wiki/%C3%89tienne_Tassin
+Q1348334,Pascal Bruckner,1948,,XXe–XXIe siècles,5,0,5,0.000980,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,,https://fr.wikipedia.org/wiki/Pascal_Bruckner
+Q27645,Mikhaïl Bakounine,1814,1876,XIXe siècle,5,2,3,0.002156,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",France | Empire russe,anarchisme | athéisme | philosophie occidentale | socialisme libertaire,https://fr.wikipedia.org/wiki/Mikha%C3%AFl_Bakounine
+Q274309,Élisabeth Badinter,1944,,XXe–XXIe siècles,5,0,5,0.000980,"Rationalisme (René Descartes, Marin Mersenne)",France,,https://fr.wikipedia.org/wiki/%C3%89lisabeth_Badinter
+Q373036,Claude Lefort,1924,2010,XXe–XXIe siècles,5,4,1,0.002674,"Structuralisme (Maurice Merleau-Ponty, Simone Weil)",France,,https://fr.wikipedia.org/wiki/Claude_Lefort
+Q3170058,Jean-Toussaint Desanti,1914,2002,XXe–XXIe siècles,5,5,0,0.003603,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Jean-Toussaint_Desanti
+Q77144,Leo Strauss,1899,1973,XIXe siècle,5,3,2,0.003063,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",États-Unis | Allemagne,,https://fr.wikipedia.org/wiki/Leo_Strauss
+Q448,Denis Diderot,1713,1784,Époque moderne (XVIe–XVIIIe),5,3,2,0.002146,"Rationalisme (René Descartes, Marin Mersenne)",royaume de France,matérialisme | encyclopédiste | philosophie des Lumières,https://fr.wikipedia.org/wiki/Denis_Diderot
+Q573120,Jean Wahl,1888,1974,XIXe siècle,5,4,1,0.002361,"Épistémologie historique (Gaston Bachelard, Abel Rey)",France,,https://fr.wikipedia.org/wiki/Jean_Wahl
+Q123382,Frithjof Schuon,1907,1998,XXe–XXIe siècles,4,3,1,0.002646,Autres courants & écoles périphériques,Suisse,philosophie éternelle | pérennialisme,https://fr.wikipedia.org/wiki/Frithjof_Schuon
+Q324932,Lucien Lévy-Bruhl,1857,1939,XIXe siècle,4,1,3,0.001813,"Positivisme (Auguste Comte, Émile Durkheim)",France,,https://fr.wikipedia.org/wiki/Lucien_L%C3%A9vy-Bruhl
+Q140694,Alexis de Tocqueville,1805,1859,XIXe siècle,4,2,2,0.001506,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/Alexis_de_Tocqueville
+Q313509,Bernard-Henri Lévy,1948,,XXe–XXIe siècles,4,0,4,0.000980,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,Nouveaux philosophes,https://fr.wikipedia.org/wiki/Bernard-Henri_L%C3%A9vy
+Q852886,François Laruelle,1937,2024,XXe–XXIe siècles,4,0,4,0.000980,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Laruelle
+Q41568,Michel de Montaigne,1533,1592,Époque moderne (XVIe–XVIIIe),4,3,1,0.008354,"Rationalisme (René Descartes, Marin Mersenne)",royaume de France,,https://fr.wikipedia.org/wiki/Michel_de_Montaigne
+Q2303850,Jules Lachelier,1832,1918,XIXe siècle,4,3,1,0.007281,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,Spiritualisme français,https://fr.wikipedia.org/wiki/Jules_Lachelier
+Q154145,Gabriel Marcel,1889,1973,XIXe siècle,4,2,2,0.002584,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,existentialisme chrétien,https://fr.wikipedia.org/wiki/Gabriel_Marcel
+Q7060,Michel Onfray,1959,,XXe–XXIe siècles,4,0,4,0.000980,"Structuralisme (Maurice Merleau-Ponty, Simone Weil)",France,hédonisme | athéisme | matérialisme | philosophie continentale,https://fr.wikipedia.org/wiki/Michel_Onfray
+Q317880,Edgar Morin,1921,2026,XXe–XXIe siècles,4,1,3,0.001258,"Épistémologie historique (Gaston Bachelard, Abel Rey)",France,philosophie continentale,https://fr.wikipedia.org/wiki/Edgar_Morin
+Q295393,Marcel Mauss,1872,1950,XIXe siècle,4,2,2,0.001607,"Positivisme (Auguste Comte, Émile Durkheim)",France,,https://fr.wikipedia.org/wiki/Marcel_Mauss
+Q7286,Émilie du Châtelet,1706,1749,Époque moderne (XVIe–XVIIIe),4,1,3,0.001147,"Rationalisme (René Descartes, Marin Mersenne)",France,philosophie des Lumières,https://fr.wikipedia.org/wiki/%C3%89milie_du_Ch%C3%A2telet
+Q3763746,Éric Alliez,1957,,XXe–XXIe siècles,4,0,4,0.000980,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",France,,https://fr.wikipedia.org/wiki/%C3%89ric_Alliez
+Q310791,Jules Michelet,1798,1874,XIXe siècle,4,2,2,0.001813,"Romantisme (Victor Cousin, Étienne Bonnot de Condillac)",France,romantisme,https://fr.wikipedia.org/wiki/Jules_Michelet
+Q267825,Guillaume de Champeaux,1070,1121,Moyen Âge,4,2,2,0.004494,"Scolastique (Anselme de Cantorbéry, Guillaume de Champeaux)",France,,https://fr.wikipedia.org/wiki/Guillaume_de_Champeaux
+Q272119,Étienne Bonnot de Condillac,1714,1780,Époque moderne (XVIe–XVIIIe),4,4,0,0.008079,"Romantisme (Victor Cousin, Étienne Bonnot de Condillac)",France,,https://fr.wikipedia.org/wiki/%C3%89tienne_Bonnot_de_Condillac
+Q345815,Pierre Laromiguière,1756,1837,Époque moderne (XVIe–XVIIIe),4,2,2,0.006698,"Romantisme (Victor Cousin, Étienne Bonnot de Condillac)",France,,https://fr.wikipedia.org/wiki/Pierre_Laromigui%C3%A8re
+Q3158533,Jacques Chevalier,1882,1962,XIXe siècle,4,3,1,0.002939,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,corporatisme,https://fr.wikipedia.org/wiki/Jacques_Chevalier_(philosophe)
+Q5752,Pierre Kropotkine,1842,1921,XIXe siècle,4,2,2,0.002115,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",république socialiste fédérative soviétique de Russie | Empire russe | Russie soviétique,anarchisme,https://fr.wikipedia.org/wiki/Pierre_Kropotkine
+Q184656,Nicolas Berdiaev,1874,1948,XIXe siècle,4,0,4,0.000980,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",France | république socialiste fédérative soviétique de Russie | Union soviétique,existentialisme | personnalisme | Philosophie religieuse russe,https://fr.wikipedia.org/wiki/Nicolas_Berdiaev
+Q332535,Sergueï Boulgakov,1871,1944,XIXe siècle,4,2,2,0.001817,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",France | Union soviétique | Empire russe,,https://fr.wikipedia.org/wiki/Sergue%C3%AF_Boulgakov
+Q467015,Henry Corbin,1903,1978,XXe–XXIe siècles,4,2,2,0.002646,"Droits humains (Jacques Maritain, Henry Corbin)",France,,https://fr.wikipedia.org/wiki/Henry_Corbin
+Q3035404,Dominique Pradelle,1964,,XXe–XXIe siècles,4,0,4,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Dominique_Pradelle
+Q467668,Louis Lavelle,1883,1951,XIXe siècle,4,2,2,0.002356,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/Louis_Lavelle
+Q4313,Alain de Lille,1114,1203,Moyen Âge,4,0,4,0.000980,"Scolastique (Anselme de Cantorbéry, Guillaume de Champeaux)",royaume de France,,https://fr.wikipedia.org/wiki/Alain_de_Lille
+Q496850,René Guénon,1886,1951,XIXe siècle,4,4,0,0.004833,Autres courants & écoles périphériques,Égypte | France,orientalisme | Tradition primordiale | pérennialisme,https://fr.wikipedia.org/wiki/Ren%C3%A9_Gu%C3%A9non
+Q82934,Claude-Henri de Rouvroy de Saint-Simon,1760,1825,Époque moderne (XVIe–XVIIIe),4,3,1,0.006867,"Positivisme (Auguste Comte, Émile Durkheim)",France,socialisme utopique,https://fr.wikipedia.org/wiki/Claude-Henri_de_Rouvroy_de_Saint-Simon
+Q7197,Simone de Beauvoir,1908,1986,XXe–XXIe siècles,4,3,1,0.001800,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,athéisme | féminisme | existentialisme,https://fr.wikipedia.org/wiki/Simone_de_Beauvoir
+Q79969,Emma Goldman,1869,1940,XIXe siècle,3,0,3,0.000980,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",États-Unis | Lituanie | France,,https://fr.wikipedia.org/wiki/Emma_Goldman
+Q3419113,Raoul Allier,1862,1939,XIXe siècle,3,0,3,0.000980,"Positivisme (Auguste Comte, Émile Durkheim)",France,,https://fr.wikipedia.org/wiki/Raoul_Allier
+Q463151,Pierre Clastres,1934,1977,XXe–XXIe siècles,3,0,3,0.000980,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",France,anthropologie anarchiste,https://fr.wikipedia.org/wiki/Pierre_Clastres
+Q3386096,Pierre Manent,1949,,XXe–XXIe siècles,3,0,3,0.000980,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/Pierre_Manent
+Q117744659,Anne Alombert,1989,,XXe–XXIe siècles,3,0,3,0.000980,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://fr.wikipedia.org/wiki/Anne_Alombert
+Q3188708,Jules Lagneau,1851,1894,XIXe siècle,3,1,2,0.002597,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/Jules_Lagneau
+Q2439239,Fabrice Hadjadj,1971,,XXe–XXIe siècles,3,0,3,0.000980,"Droits humains (Jacques Maritain, Henry Corbin)",France,,https://fr.wikipedia.org/wiki/Fabrice_Hadjadj
+Q201477,Nicolas de Condorcet,1743,1794,Époque moderne (XVIe–XVIIIe),3,2,1,0.001917,"Rationalisme (René Descartes, Marin Mersenne)",France,philosophie des Lumières,https://fr.wikipedia.org/wiki/Nicolas_de_Condorcet
+Q192066,Paul Ricœur,1913,2005,XXe–XXIe siècles,3,1,2,0.001813,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/Paul_Ric%C5%93ur
+Q15975,Montesquieu,1689,1755,Époque moderne (XVIe–XVIIIe),3,3,0,0.004764,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",royaume de France,,https://fr.wikipedia.org/wiki/Montesquieu
+Q507014,Paul Virilio,1932,2018,XXe–XXIe siècles,3,0,3,0.000980,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/Paul_Virilio
+Q289333,Étienne Balibar,1942,,XXe–XXIe siècles,3,0,3,0.000980,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,marxisme,https://fr.wikipedia.org/wiki/%C3%89tienne_Balibar
+Q505296,Nicos Poulantzas,1936,1979,XXe–XXIe siècles,3,0,3,0.000980,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",Grèce | France,philosophie continentale | marxisme occidental,https://fr.wikipedia.org/wiki/Nicos_Poulantzas
+Q644620,Quentin Meillassoux,1967,,XXe–XXIe siècles,3,0,3,0.000980,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",France,,https://fr.wikipedia.org/wiki/Quentin_Meillassoux
+Q192315,Pierre Gassendi,1592,1655,Époque moderne (XVIe–XVIIIe),3,2,1,0.002561,"Rationalisme (René Descartes, Marin Mersenne)",royaume de France,,https://fr.wikipedia.org/wiki/Pierre_Gassendi
+Q340234,Achille Mbembe,1957,,XXe–XXIe siècles,3,0,3,0.000980,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",Cameroun,post-colonialisme,https://fr.wikipedia.org/wiki/Achille_Mbembe
+Q2602418,Yvonne Picard,1920,1943,XXe–XXIe siècles,3,0,3,0.000980,"Épistémologie historique (Gaston Bachelard, Abel Rey)",France,marxisme | phénoménologie,https://fr.wikipedia.org/wiki/Yvonne_Picard
+Q263201,Monique Wittig,1935,2003,XXe–XXIe siècles,3,0,3,0.000980,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",France,féminisme radical | Lesbiennes radicales | féminisme matérialiste | lesboféminisme,https://fr.wikipedia.org/wiki/Monique_Wittig
+Q317554,Hugues de Saint-Victor,1096,1141,Moyen Âge,3,2,1,0.003540,"Scolastique (Anselme de Cantorbéry, Guillaume de Champeaux)",royaume de France | duché de Saxe,,https://fr.wikipedia.org/wiki/Hugues_de_Saint-Victor
+Q4295,Pierre Abélard,1079,1142,Moyen Âge,3,1,2,0.001188,"Scolastique (Anselme de Cantorbéry, Guillaume de Champeaux)",royaume de France,musique de la période classique | scolastique | nominalisme,https://fr.wikipedia.org/wiki/Pierre_Ab%C3%A9lard
+Q20903300,Michel Adam,1926,2007,XXe–XXIe siècles,3,0,3,0.000980,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/Michel_Adam
+Q355237,Bruno Latour,1947,2022,XXe–XXIe siècles,3,0,3,0.000980,"Épistémologie historique (Gaston Bachelard, Abel Rey)",France,,https://fr.wikipedia.org/wiki/Bruno_Latour
+Q3592076,Étienne Borne,1907,1993,XXe–XXIe siècles,3,2,1,0.001797,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/%C3%89tienne_Borne
+Q282280,Vladimir Soloviev,1853,1900,XIXe siècle,3,3,0,0.004524,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",Empire russe,,https://fr.wikipedia.org/wiki/Vladimir_Soloviev
+Q15407141,Yves Floucat,1950,,XXe–XXIe siècles,3,0,3,0.000980,"Droits humains (Jacques Maritain, Henry Corbin)",France,,https://fr.wikipedia.org/wiki/Yves_Floucat
+Q3312923,Miguel Abensour,1939,2017,XXe–XXIe siècles,3,0,3,0.000980,"Structuralisme (Maurice Merleau-Ponty, Simone Weil)",France,,https://fr.wikipedia.org/wiki/Miguel_Abensour
+Q298075,Guy Debord,1931,1994,XXe–XXIe siècles,3,2,1,0.001445,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,Internationale situationniste | Internationale lettriste,https://fr.wikipedia.org/wiki/Guy_Debord
+Q41590,Mircea Eliade,1907,1986,XXe–XXIe siècles,3,1,2,0.001813,Autres courants & écoles périphériques,États-Unis | royaume de Roumanie | République populaire roumaine,,https://fr.wikipedia.org/wiki/Mircea_Eliade
+Q193405,Emil Cioran,1911,1995,XXe–XXIe siècles,3,0,3,0.000980,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",Roumanie | Autriche-Hongrie | royaume de Roumanie,existentialisme | philosophie continentale | pessimisme | anti-intellectualisme,https://fr.wikipedia.org/wiki/Emil_Cioran
+Q551761,Jean Guitton,1901,1999,XXe–XXIe siècles,3,1,2,0.001478,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://fr.wikipedia.org/wiki/Jean_Guitton
+Q316674,Louis de Bonald,1754,1840,Époque moderne (XVIe–XVIIIe),3,3,0,0.008880,"Positivisme (Auguste Comte, Émile Durkheim)",France,,https://fr.wikipedia.org/wiki/Louis_de_Bonald
+Q43939,Anselme de Cantorbéry,1033,1109,Moyen Âge,3,3,0,0.024807,"Scolastique (Anselme de Cantorbéry, Guillaume de Champeaux)",royaume de France,,https://fr.wikipedia.org/wiki/Anselme_de_Cantorb%C3%A9ry
+Q569607,Anselme de Laon,1050,1117,Moyen Âge,3,2,1,0.003395,"Scolastique (Anselme de Cantorbéry, Guillaume de Champeaux)",royaume de France,,https://fr.wikipedia.org/wiki/Anselme_de_Laon
+Q515633,Jean Cavaillès,1903,1944,XXe–XXIe siècles,3,2,1,0.002134,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/Jean_Cavaill%C3%A8s
+Q583119,Gilbert de La Porrée,1070,1154,Moyen Âge,3,1,2,0.001188,"Scolastique (Anselme de Cantorbéry, Guillaume de Champeaux)",France,,https://fr.wikipedia.org/wiki/Gilbert_de_La_Porr%C3%A9e
+Q101638,Mary Wollstonecraft,1759,1797,Époque moderne (XVIe–XVIIIe),2,1,1,0.001258,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",royaume de Grande-Bretagne,féminisme,https://fr.wikipedia.org/wiki/Mary_Wollstonecraft
+Q123413,Titus Burckhardt,1908,1984,XXe–XXIe siècles,2,0,2,0.000980,Autres courants & écoles périphériques,Suisse,,https://fr.wikipedia.org/wiki/Titus_Burckhardt
+Q3170848,Jean Borella,1930,2026,XXe–XXIe siècles,2,0,2,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Jean_Borella
+Q3048,Charles Maurras,1868,1952,XIXe siècle,2,1,1,0.001258,"Droits humains (Jacques Maritain, Henry Corbin)",France,néo-classicisme | positivisme | royalisme | Félibrige,https://fr.wikipedia.org/wiki/Charles_Maurras
+Q129228,René Girard,1923,2015,XXe–XXIe siècles,2,1,1,0.001813,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",États-Unis | France,,https://fr.wikipedia.org/wiki/Ren%C3%A9_Girard
+Q53449481,Pierre Guenancia,1949,,XXe–XXIe siècles,2,0,2,0.000980,"Rationalisme (René Descartes, Marin Mersenne)",France,,https://fr.wikipedia.org/wiki/Pierre_Guenancia
+Q383751,Souleymane Bachir Diagne,1955,,XXe–XXIe siècles,2,0,2,0.000980,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",Sénégal,,https://fr.wikipedia.org/wiki/Souleymane_Bachir_Diagne
+Q432690,Catherine Malabou,1959,,XXe–XXIe siècles,2,0,2,0.000980,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,socialisme libertaire,https://fr.wikipedia.org/wiki/Catherine_Malabou
+Q3313749,Mikkel Borch-Jacobsen,1951,,XXe–XXIe siècles,2,0,2,0.000980,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,,https://fr.wikipedia.org/wiki/Mikkel_Borch-Jacobsen
+Q1344799,Richard de Saint-Victor,1110,1173,Moyen Âge,2,1,1,0.002521,"Scolastique (Anselme de Cantorbéry, Guillaume de Champeaux)",royaume de France,,https://fr.wikipedia.org/wiki/Richard_de_Saint-Victor
+Q931898,Guillaume d'Auxerre,1145,1231,Moyen Âge,2,1,1,0.001813,"Scolastique (Anselme de Cantorbéry, Guillaume de Champeaux)",France,,https://fr.wikipedia.org/wiki/Guillaume_d%27Auxerre
+Q1384603,Jacques Bouveresse,1940,2021,XXe–XXIe siècles,2,2,0,0.002646,Autres courants & écoles périphériques,France,athéisme,https://fr.wikipedia.org/wiki/Jacques_Bouveresse
+Q84352,André Gorz,1923,2007,XXe–XXIe siècles,2,0,2,0.000980,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",Autriche | France,écologie libertaire | décroissance | écologisme,https://fr.wikipedia.org/wiki/Andr%C3%A9_Gorz
+Q2394646,Philippe-Joseph Salazar,1955,,XXe–XXIe siècles,2,0,2,0.000980,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://fr.wikipedia.org/wiki/Philippe-Joseph_Salazar
+Q18692704,Bérénice Levet,1971,,XXe–XXIe siècles,2,0,2,0.000980,"Structuralisme (Maurice Merleau-Ponty, Simone Weil)",France,,https://fr.wikipedia.org/wiki/B%C3%A9r%C3%A9nice_Levet
+Q3166409,Jean-Jacques Salomon,1929,2008,XXe–XXIe siècles,2,0,2,0.000980,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/Jean-Jacques_Salomon
+Q3385436,Pierre Hassner,1933,2018,XXe–XXIe siècles,2,0,2,0.000980,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France | Roumanie,,https://fr.wikipedia.org/wiki/Pierre_Hassner
+Q1376734,Pierre-André Taguieff,1946,,XXe–XXIe siècles,2,0,2,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Pierre-Andr%C3%A9_Taguieff
+Q164374,Pierre Louis Moreau de Maupertuis,1698,1759,Époque moderne (XVIe–XVIIIe),2,1,1,0.001305,"Rationalisme (René Descartes, Marin Mersenne)",France,,https://fr.wikipedia.org/wiki/Pierre_Louis_Moreau_de_Maupertuis
+Q1685382,Jean Bollack,1923,2012,XXe–XXIe siècles,2,2,0,0.002230,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Jean_Bollack
+Q520471,André Laks,1950,,XXe–XXIe siècles,2,0,2,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Andr%C3%A9_Laks
+Q517390,Chantal Delsol,1947,,XXe–XXIe siècles,2,0,2,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Chantal_Delsol
+Q5715809,Henric Sanielevici,1875,1951,XIXe siècle,2,0,2,0.000980,Autres courants & écoles périphériques,Roumanie,,https://en.wikipedia.org/wiki/Henric_Sanielevici
+Q159876,Julia Kristeva,1941,,XXe–XXIe siècles,2,0,2,0.000980,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France | Bulgarie,post-structuralisme | philosophie occidentale,https://fr.wikipedia.org/wiki/Julia_Kristeva
+Q181707,Charles Fourier,1772,1837,Époque moderne (XVIe–XVIIIe),2,2,0,0.002167,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",France,socialisme utopique,https://fr.wikipedia.org/wiki/Charles_Fourier
+Q2849286,Ange Guépin,1805,1873,XIXe siècle,2,0,2,0.000980,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",France,,https://fr.wikipedia.org/wiki/Ange_Gu%C3%A9pin
+Q444852,Isabelle Stengers,1949,,XXe–XXIe siècles,2,0,2,0.000980,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",Belgique,,https://fr.wikipedia.org/wiki/Isabelle_Stengers
+Q912704,Brian Massumi,1956,,XXe–XXIe siècles,2,0,2,0.000980,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",Canada,,https://fr.wikipedia.org/wiki/Brian_Massumi
+Q951460,François Zourabichvili,1965,2006,XXe–XXIe siècles,2,0,2,0.000980,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",France,,https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Zourabichvili
+Q188663,Marin Mersenne,1588,1648,Époque moderne (XVIe–XVIIIe),2,1,1,0.021174,"Rationalisme (René Descartes, Marin Mersenne)",France,,https://fr.wikipedia.org/wiki/Marin_Mersenne
+Q193670,Frantz Fanon,1925,1961,XXe–XXIe siècles,2,1,1,0.001258,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,décolonialité,https://fr.wikipedia.org/wiki/Frantz_Fanon
+Q229264,Georges-Louis Leclerc de Buffon,1707,1788,Époque moderne (XVIe–XVIIIe),2,1,1,0.001593,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/Georges-Louis_Leclerc_de_Buffon
+Q2027982,Charles Secrétan,1815,1895,XIXe siècle,2,2,0,0.002091,"Positivisme (Auguste Comte, Émile Durkheim)",Suisse,,https://fr.wikipedia.org/wiki/Charles_Secr%C3%A9tan
+Q208230,Claude Bernard,1813,1878,XIXe siècle,2,2,0,0.003331,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/Claude_Bernard
+Q220856,Charles Renouvier,1815,1903,XIXe siècle,2,2,0,0.002671,"Positivisme (Auguste Comte, Émile Durkheim)",France,libre-pensée | criticisme,https://fr.wikipedia.org/wiki/Charles_Renouvier
+Q2577106,Octave Hamelin,1856,1907,XIXe siècle,2,1,1,0.001663,"Positivisme (Auguste Comte, Émile Durkheim)",France,Néokantisme,https://fr.wikipedia.org/wiki/Octave_Hamelin
+Q274319,Édouard Glissant,1928,2011,XXe–XXIe siècles,2,0,2,0.000980,"Épistémologie historique (Gaston Bachelard, Abel Rey)",France,,https://fr.wikipedia.org/wiki/%C3%89douard_Glissant
+Q2716613,Ferdinand Alquié,1906,1985,XXe–XXIe siècles,2,1,1,0.001348,"Rationalisme (René Descartes, Marin Mersenne)",France,,https://fr.wikipedia.org/wiki/Ferdinand_Alqui%C3%A9
+Q351691,Antoine Destutt de Tracy,1754,1836,Époque moderne (XVIe–XVIIIe),2,1,1,0.003827,"Romantisme (Victor Cousin, Étienne Bonnot de Condillac)",France,,https://fr.wikipedia.org/wiki/Antoine_Destutt_de_Tracy
+Q2743421,Étienne Souriau,1892,1979,XIXe siècle,2,2,0,0.002091,"Épistémologie historique (Gaston Bachelard, Abel Rey)",France,,https://fr.wikipedia.org/wiki/%C3%89tienne_Souriau
+Q274978,Émile Bréhier,1876,1952,XIXe siècle,2,1,1,0.002383,"Structuralisme (Maurice Merleau-Ponty, Simone Weil)",France,,https://fr.wikipedia.org/wiki/%C3%89mile_Br%C3%A9hier
+Q3308844,Michel Alexandre,1888,1952,XIXe siècle,2,1,1,0.001397,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/Michel_Alexandre_(philosophe)
+Q51954763,Monette Martinet,1915,2011,XXe–XXIe siècles,2,0,2,0.000980,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/Monette_Martinet
+Q281179,Jean de Gerson,1363,1429,Moyen Âge,2,1,1,0.001397,Autres courants & écoles périphériques,royaume de France,,https://fr.wikipedia.org/wiki/Jean_de_Gerson
+Q744014,Nicolas de Clamanges,1363,1437,Moyen Âge,2,0,2,0.000980,Autres courants & écoles périphériques,royaume de France,,https://fr.wikipedia.org/wiki/Nicolas_de_Clamanges
+Q20724,Louis Couturat,1868,1914,XIXe siècle,2,0,2,0.000980,"Rationalisme (René Descartes, Marin Mersenne)",France,,https://fr.wikipedia.org/wiki/Louis_Couturat
+Q28918,Luce Irigaray,1930,,XXe–XXIe siècles,2,2,0,0.001563,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",Belgique | France,,https://fr.wikipedia.org/wiki/Luce_Irigaray
+Q289739,Étienne Gilson,1884,1978,XIXe siècle,2,2,0,0.002382,"Droits humains (Jacques Maritain, Henry Corbin)",France,,https://fr.wikipedia.org/wiki/%C3%89tienne_Gilson
+Q290227,Étienne de La Boétie,1530,1563,Époque moderne (XVIe–XVIIIe),2,2,0,0.002091,"Structuralisme (Maurice Merleau-Ponty, Simone Weil)",France,,https://fr.wikipedia.org/wiki/%C3%89tienne_de_La_Bo%C3%A9tie
+Q27666150,Maxime David,1885,1914,XIXe siècle,2,0,2,0.000980,"Positivisme (Auguste Comte, Émile Durkheim)",France,,https://fr.wikipedia.org/wiki/Maxime_David_(philosophe)
+Q297435,Roscelin de Compiègne,1050,1121,Moyen Âge,2,2,0,0.003395,"Scolastique (Anselme de Cantorbéry, Guillaume de Champeaux)",royaume de France,,https://fr.wikipedia.org/wiki/Roscelin_de_Compi%C3%A8gne
+Q82049,George Berkeley,1685,1753,Époque moderne (XVIe–XVIIIe),2,1,1,0.002718,"Rationalisme (René Descartes, Marin Mersenne)",royaume d'Irlande,empirisme | Immatérialisme,https://fr.wikipedia.org/wiki/George_Berkeley
+Q3098636,Jacques Rohault,1618,1672,Époque moderne (XVIe–XVIIIe),2,2,0,0.002230,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Jacques_Rohault
+Q3507055,Sylvain Leroy,1632,1707,Époque moderne (XVIe–XVIIIe),2,0,2,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Sylvain_Leroy
+Q3106259,Gilles Gaston Granger,1920,2016,XXe–XXIe siècles,2,2,0,0.002646,Autres courants & écoles périphériques,France | Brésil,,https://fr.wikipedia.org/wiki/Gilles_Gaston_Granger
+Q290140,Étienne Vacherot,1809,1897,XIXe siècle,2,0,2,0.000980,"Romantisme (Victor Cousin, Étienne Bonnot de Condillac)",France,,https://fr.wikipedia.org/wiki/%C3%89tienne_Vacherot
+Q2959720,Charles Magloire Bénard,1807,1898,XIXe siècle,2,0,2,0.000980,"Romantisme (Victor Cousin, Étienne Bonnot de Condillac)",France,,https://fr.wikipedia.org/wiki/Charles_Magloire_B%C3%A9nard
+Q3124002,Gérard Granel,1930,2000,XXe–XXIe siècles,2,2,0,0.002027,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://fr.wikipedia.org/wiki/G%C3%A9rard_Granel
+Q315210,Maurice Blanchot,1907,2003,XXe–XXIe siècles,2,2,0,0.001751,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,,https://fr.wikipedia.org/wiki/Maurice_Blanchot
+Q315372,Gabriel Tarde,1843,1904,XIXe siècle,2,1,1,0.001188,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",France,,https://fr.wikipedia.org/wiki/Gabriel_Tarde
+Q3157543,Jacob Gordin,1896,1947,XIXe siècle,2,2,0,0.008785,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France | Allemagne | Empire russe,Néokantisme,https://fr.wikipedia.org/wiki/Jacob_Gordin
+Q351359,Emmanuel Mounier,1905,1950,XXe–XXIe siècles,2,1,1,0.001235,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,personnalisme | personnalisme communautaire,https://fr.wikipedia.org/wiki/Emmanuel_Mounier
+Q775989,Raphaël Enthoven,1975,,XXe–XXIe siècles,2,0,2,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Enthoven
+Q3170621,Jean Baruzi,1881,1953,XIXe siècle,2,1,1,0.002105,"Droits humains (Jacques Maritain, Henry Corbin)",France,,https://fr.wikipedia.org/wiki/Jean_Baruzi
+Q372888,Clarembaud d'Arras,1110,1160,Moyen Âge,2,0,2,0.000980,"Scolastique (Anselme de Cantorbéry, Guillaume de Champeaux)",France,,https://fr.wikipedia.org/wiki/Clarembaud_d%27Arras
+Q318580,Pierre d'Ailly,1350,1420,Moyen Âge,2,2,0,0.002584,Autres courants & écoles périphériques,France | royaume de France,,https://fr.wikipedia.org/wiki/Pierre_d%27Ailly
+Q319243,Alexandre Koyré,1892,1964,XIXe siècle,2,2,0,0.003636,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France | Empire russe,,https://fr.wikipedia.org/wiki/Alexandre_Koyr%C3%A9
+Q323245,Antoine-Augustin Cournot,1801,1877,XIXe siècle,2,1,1,0.001990,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",France,,https://fr.wikipedia.org/wiki/Antoine-Augustin_Cournot
+Q327198,Albert Lautman,1908,1944,XXe–XXIe siècles,2,0,2,0.000980,"Rationalisme (René Descartes, Marin Mersenne)",France,épistémologie historique,https://fr.wikipedia.org/wiki/Albert_Lautman
+Q3288822,Marcel Conche,1922,2022,XXe–XXIe siècles,2,1,1,0.001084,"Rationalisme (René Descartes, Marin Mersenne)",France,,https://fr.wikipedia.org/wiki/Marcel_Conche
+Q334965,Charles Péguy,1873,1914,XIXe siècle,2,2,0,0.001427,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,philosophie politique | personnalisme,https://fr.wikipedia.org/wiki/Charles_P%C3%A9guy
+Q2093915,Pierre Rosanvallon,1948,,XXe–XXIe siècles,2,0,2,0.000980,"Structuralisme (Maurice Merleau-Ponty, Simone Weil)",France,anti-totalitarianism,https://fr.wikipedia.org/wiki/Pierre_Rosanvallon
+Q456301,Chaïm Perelman,1912,1984,XXe–XXIe siècles,2,1,1,0.001813,Autres courants & écoles périphériques,Belgique | Pologne,Nouvelle Rhétorique | École de Bruxelles,https://fr.wikipedia.org/wiki/Cha%C3%AFm_Perelman
+Q3557194,Victor Brochard,1848,1907,XIXe siècle,2,2,0,0.003904,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/Victor_Brochard
+Q356572,François Vatable,1495,1547,Époque moderne (XVIe–XVIIIe),2,2,0,0.002646,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Vatable
+Q51409458,Jean-Claude Margolin,1923,2013,XXe–XXIe siècles,2,0,2,0.000980,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/Jean-Claude_Margolin
+Q364310,Maurice Blondel,1861,1949,XIXe siècle,2,2,0,0.002094,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://fr.wikipedia.org/wiki/Maurice_Blondel_(philosophe)
+Q364456,Michel Serres,1930,2019,XXe–XXIe siècles,2,2,0,0.001625,"Épistémologie historique (Gaston Bachelard, Abel Rey)",France,,https://fr.wikipedia.org/wiki/Michel_Serres
+Q376124,Pierre de La Ramée,1515,1572,Époque moderne (XVIe–XVIIIe),2,2,0,0.002646,Autres courants & écoles périphériques,royaume de France,,https://fr.wikipedia.org/wiki/Pierre_de_La_Ram%C3%A9e
+Q214622,Níkos Kazantzákis,1883,1957,XIXe siècle,2,0,2,0.000980,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",Grèce,,https://fr.wikipedia.org/wiki/N%C3%ADkos_Kazantz%C3%A1kis
+Q55714887,Émile Grucker,1828,1904,XIXe siècle,2,1,1,0.001813,"Romantisme (Victor Cousin, Étienne Bonnot de Condillac)",France,,https://www.wikidata.org/wiki/Q55714887
+Q467470,Jacques Rancière,1940,,XXe–XXIe siècles,2,2,0,0.001313,"Structuralisme (Maurice Merleau-Ponty, Simone Weil)",France,post-marxisme,https://fr.wikipedia.org/wiki/Jacques_Ranci%C3%A8re
+Q568497,Pierre-Daniel Huet,1630,1721,Époque moderne (XVIe–XVIIIe),2,1,1,0.001813,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Pierre-Daniel_Huet
+Q631466,Benny Lévy,1945,2003,XXe–XXIe siècles,2,1,1,0.001813,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,,https://fr.wikipedia.org/wiki/Benny_L%C3%A9vy
+Q658109,Thierry de Chartres,1100,1155,Moyen Âge,2,2,0,0.001605,"Scolastique (Anselme de Cantorbéry, Guillaume de Champeaux)",royaume de France,,https://fr.wikipedia.org/wiki/Thierry_de_Chartres
+Q678163,Henri Gouhier,1898,1994,XIXe siècle,2,2,0,0.001383,"Épistémologie historique (Gaston Bachelard, Abel Rey)",France,,https://fr.wikipedia.org/wiki/Henri_Gouhier
+Q710052,Célestin Bouglé,1870,1940,XIXe siècle,2,2,0,0.002172,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,positivisme,https://fr.wikipedia.org/wiki/C%C3%A9lestin_Bougl%C3%A9
+Q826272,Bernard de Chartres,,1126,Moyen Âge,2,2,0,0.002318,"Scolastique (Anselme de Cantorbéry, Guillaume de Champeaux)",royaume de France,,https://fr.wikipedia.org/wiki/Bernard_de_Chartres
+Q1090702,Lucien Laberthonnière,1860,1932,XIXe siècle,1,1,0,0.001261,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://fr.wikipedia.org/wiki/Lucien_Laberthonni%C3%A8re
+Q7146983,Patrick Laude,1958,,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Patrick_Laude
+Q124065,Alexandre Vinet,1797,1847,XIXe siècle,1,1,0,0.001258,"Positivisme (Auguste Comte, Émile Durkheim)",Suisse,,https://fr.wikipedia.org/wiki/Alexandre_Vinet
+Q126462,Thomas Paine,1737,1809,Époque moderne (XVIe–XVIIIe),1,1,0,0.002049,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",États-Unis | France | royaume de Grande-Bretagne,,https://fr.wikipedia.org/wiki/Thomas_Paine
+Q3121359,Gustave d'Eichthal,1804,1886,XIXe siècle,1,0,1,0.000980,"Positivisme (Auguste Comte, Émile Durkheim)",France,saint-simonisme,https://fr.wikipedia.org/wiki/Gustave_d%27Eichthal
+Q463441,Théodule-Armand Ribot,1839,1916,XIXe siècle,1,0,1,0.000980,"Positivisme (Auguste Comte, Émile Durkheim)",France,,https://fr.wikipedia.org/wiki/Th%C3%A9odule-Armand_Ribot
+Q981459,Pierre Laffitte,1823,1903,XIXe siècle,1,0,1,0.000980,"Positivisme (Auguste Comte, Émile Durkheim)",France,positivisme,https://fr.wikipedia.org/wiki/Pierre_Laffitte_(philosophe)
+Q1245071,Marcel Detienne,1935,2019,XXe–XXIe siècles,1,0,1,0.000980,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",Belgique | France,structuralisme,https://fr.wikipedia.org/wiki/Marcel_Detienne
+Q472206,Jean-Pierre Vernant,1914,2007,XXe–XXIe siècles,1,0,1,0.000980,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,,https://fr.wikipedia.org/wiki/Jean-Pierre_Vernant
+Q314172,Pierre Duhem,1861,1916,XIXe siècle,1,0,1,0.000980,"Rationalisme (René Descartes, Marin Mersenne)",France,,https://fr.wikipedia.org/wiki/Pierre_Duhem
+Q3091395,Jean-Pierre Dupuy,1941,,XXe–XXIe siècles,1,0,1,0.000980,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,,https://fr.wikipedia.org/wiki/Jean-Pierre_Dupuy
+Q234964,Hélène Cixous,1937,,XXe–XXIe siècles,1,0,1,0.000980,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://fr.wikipedia.org/wiki/H%C3%A9l%C3%A8ne_Cixous
+Q1333153,Philippe Lacoue-Labarthe,1940,2007,XXe–XXIe siècles,1,1,0,0.001397,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,,https://fr.wikipedia.org/wiki/Philippe_Lacoue-Labarthe
+Q105045773,Jean-Hugues Barthélémy,,,Époque non datée,1,0,1,0.000980,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://www.wikidata.org/wiki/Q105045773
+Q1345657,Marc Antoine Muret,1526,1585,Époque moderne (XVIe–XVIIIe),1,1,0,0.008081,"Rationalisme (René Descartes, Marin Mersenne)",France,,https://fr.wikipedia.org/wiki/Marc_Antoine_Muret
+Q1349785,Jean Beaufret,1907,1982,XXe–XXIe siècles,1,1,0,0.001813,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Jean_Beaufret
+Q3084656,François Fédier,1935,2021,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Fran%C3%A7ois_F%C3%A9dier
+Q13575,François Quesnay,1694,1774,Époque moderne (XVIe–XVIIIe),1,1,0,0.001147,"Romantisme (Victor Cousin, Étienne Bonnot de Condillac)",France,physiocratie,https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Quesnay
+Q120002825,Frédéric Cossutta,,,Époque non datée,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://www.wikidata.org/wiki/Q120002825
+Q3453681,Ruwen Ogien,1947,2017,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Ruwen_Ogien
+Q152388,Theodor W. Adorno,1903,1969,XXe–XXIe siècles,1,1,0,0.001397,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",États-Unis | Suisse | Autriche,philosophie continentale | école de Francfort | nouvelle musique,https://fr.wikipedia.org/wiki/Theodor_W._Adorno
+Q516614,Bracha L. Ettinger,1948,,XXe–XXIe siècles,1,0,1,0.000980,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France | Israël,,https://fr.wikipedia.org/wiki/Bracha_L._Ettinger
+Q153232,Jean Le Rond d'Alembert,1717,1783,Époque moderne (XVIe–XVIIIe),1,1,0,0.002610,"Rationalisme (René Descartes, Marin Mersenne)",royaume de France,philosophie des Lumières,https://fr.wikipedia.org/wiki/Jean_Le_Rond_d%27Alembert
+Q2977087,Claude Bruaire,1932,1986,XXe–XXIe siècles,1,0,1,0.000980,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/Claude_Bruaire
+Q157155,Ernest Renan,1823,1892,XIXe siècle,1,1,0,0.001147,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://fr.wikipedia.org/wiki/Ernest_Renan
+Q3351331,Olivier Rey,1964,,XXe–XXIe siècles,1,0,1,0.000980,"Structuralisme (Maurice Merleau-Ponty, Simone Weil)",France,,https://fr.wikipedia.org/wiki/Olivier_Rey_(philosophe)
+Q326000,Maurice Halbwachs,1877,1945,XIXe siècle,1,0,1,0.000980,"Positivisme (Auguste Comte, Émile Durkheim)",France,,https://fr.wikipedia.org/wiki/Maurice_Halbwachs
+Q5621275,Gustave Belot,1859,1929,XIXe siècle,1,0,1,0.000980,"Positivisme (Auguste Comte, Émile Durkheim)",France,,https://fr.wikipedia.org/wiki/Gustave_Belot
+Q162597,Henri Lefebvre,1901,1991,XXe–XXIe siècles,1,1,0,0.001397,Autres courants & écoles périphériques,France,marxisme | Géographie radicale,https://fr.wikipedia.org/wiki/Henri_Lefebvre
+Q28890047,Jean-François Balaudé,1963,,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Balaud%C3%A9
+Q1712243,Julien Freund,1921,1993,XXe–XXIe siècles,1,1,0,0.001397,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Julien_Freund
+Q171969,Georges Cuvier,1769,1832,Époque moderne (XVIe–XVIIIe),1,1,0,0.001397,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Georges_Cuvier
+Q183509,Ilya Prigogine,1917,2003,XXe–XXIe siècles,1,1,0,0.001397,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",Belgique | Empire russe,,https://fr.wikipedia.org/wiki/Ilya_Prigogine
+Q520417,Jacques-Alain Miller,1944,,XXe–XXIe siècles,1,0,1,0.000980,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://fr.wikipedia.org/wiki/Jacques-Alain_Miller
+Q448427,Sarah Kofman,1934,1994,XXe–XXIe siècles,1,0,1,0.000980,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",France,,https://fr.wikipedia.org/wiki/Sarah_Kofman
+Q3290713,Marguerite Léna,1939,,XXe–XXIe siècles,1,0,1,0.000980,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/Marguerite_L%C3%A9na
+Q375438,François Bernier,1620,1688,Époque moderne (XVIe–XVIIIe),1,0,1,0.000980,"Rationalisme (René Descartes, Marin Mersenne)",royaume de France,,https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Bernier_(philosophe)
+Q1986444,Nicolas Antoine Boulanger,1722,1759,Époque moderne (XVIe–XVIIIe),1,1,0,0.002334,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/Nicolas_Antoine_Boulanger
+Q200639,Paul Valéry,1871,1945,XIXe siècle,1,1,0,0.001194,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://fr.wikipedia.org/wiki/Paul_Val%C3%A9ry
+Q201221,Alexandre Herzen,1812,1870,XIXe siècle,1,1,0,0.001591,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",Suisse | France | Empire russe,,https://fr.wikipedia.org/wiki/Alexandre_Herzen
+Q6985771,Frank Abauzit,1870,1938,XIXe siècle,1,0,1,0.000980,"Positivisme (Auguste Comte, Émile Durkheim)",France,,https://www.wikidata.org/wiki/Q6985771
+Q203674,Pierre Klossowski,1905,2001,XXe–XXIe siècles,1,1,0,0.001348,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",France,,https://fr.wikipedia.org/wiki/Pierre_Klossowski
+Q214816,Pierre Bayle,1647,1706,Époque moderne (XVIe–XVIIIe),1,1,0,0.001656,"Rationalisme (René Descartes, Marin Mersenne)",France,scepticisme,https://fr.wikipedia.org/wiki/Pierre_Bayle
+Q221303,Anne Robert Jacques Turgot,1727,1781,Époque moderne (XVIe–XVIIIe),1,1,0,0.001147,"Romantisme (Victor Cousin, Étienne Bonnot de Condillac)",France,,https://fr.wikipedia.org/wiki/Anne_Robert_Jacques_Turgot
+Q22662,René Maurice Fréchet,1878,1973,XIXe siècle,1,1,0,0.001813,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Ren%C3%A9_Maurice_Fr%C3%A9chet
+Q3102352,Georges Bouligand,1889,1979,XIXe siècle,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Georges_Bouligand
+Q2292575,Pierre Gilles,1490,1555,Époque moderne (XVIe–XVIIIe),1,1,0,0.001813,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Pierre_Gilles
+Q1772423,Georges d'Armagnac,1500,1585,Époque moderne (XVIe–XVIIIe),1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Georges_d%27Armagnac
+Q2412465,Jean de Coras,1515,1572,Époque moderne (XVIe–XVIIIe),1,1,0,0.001813,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Jean_de_Coras
+Q3364970,Pardoux Duprat,1520,1570,Époque moderne (XVIe–XVIIIe),1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Pardoux_Duprat
+Q25320,Paul Langevin,1872,1946,XIXe siècle,1,1,0,0.001813,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Paul_Langevin
+Q7367176,Edmond Bauer,1880,1963,XIXe siècle,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Edmond_Bauer
+Q2606914,Alfred Fouillée,1838,1912,XIXe siècle,1,1,0,0.006068,"Rationalisme (René Descartes, Marin Mersenne)",France,éclectisme,https://fr.wikipedia.org/wiki/Alfred_Fouill%C3%A9e
+Q264918,Arthur de Gobineau,1816,1882,XIXe siècle,1,1,0,0.001813,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Arthur_de_Gobineau
+Q2589859,Georges Vacher de Lapouge,1854,1936,XIXe siècle,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Georges_Vacher_de_Lapouge
+Q263730,Alejandro Jodorowsky,1929,,XXe–XXIe siècles,1,0,1,0.000980,"Épistémologie historique (Gaston Bachelard, Abel Rey)",France | Chili,surréalisme | avant-garde,https://fr.wikipedia.org/wiki/Alejandro_Jodorowsky
+Q764300,Dominique Lecourt,1944,2022,XXe–XXIe siècles,1,0,1,0.000980,"Épistémologie historique (Gaston Bachelard, Abel Rey)",France,,https://fr.wikipedia.org/wiki/Dominique_Lecourt
+Q382582,Maine de Biran,1766,1824,Époque moderne (XVIe–XVIIIe),1,0,1,0.000980,"Romantisme (Victor Cousin, Étienne Bonnot de Condillac)",France,,https://fr.wikipedia.org/wiki/Maine_de_Biran
+Q47157505,André Giovanni,1927,,XXe–XXIe siècles,1,0,1,0.000980,"Épistémologie historique (Gaston Bachelard, Abel Rey)",France,,https://www.wikidata.org/wiki/Q47157505
+Q274358,Édouard Le Roy,1870,1954,XIXe siècle,1,1,0,0.001339,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/%C3%89douard_Le_Roy
+Q1029232,Camille Mélinand,1865,1951,XIXe siècle,1,0,1,0.000980,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,Néokantisme,https://fr.wikipedia.org/wiki/Camille_M%C3%A9linand
+Q224029,André Maurois,1885,1967,XIXe siècle,1,0,1,0.000980,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/Andr%C3%A9_Maurois
+Q5546769,Georges Bénézé,1888,1978,XIXe siècle,1,0,1,0.000980,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/Georges_B%C3%A9n%C3%A9z%C3%A9
+Q63485315,Jeanne Halbwachs,1890,1980,XIXe siècle,1,0,1,0.000980,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/Jeanne_Halbwachs
+Q275500,Jean Buridan,1295,1358,Moyen Âge,1,1,0,0.001813,Autres courants & écoles périphériques,royaume de France,logique | nominalisme,https://fr.wikipedia.org/wiki/Jean_Buridan
+Q310777,Nicole Oresme,1320,1382,Moyen Âge,1,0,1,0.000980,Autres courants & écoles périphériques,royaume de France,,https://fr.wikipedia.org/wiki/Nicole_Oresme
+Q2788053,Augustin Mansion,1882,1966,XIXe siècle,1,1,0,0.001813,Autres courants & écoles périphériques,Belgique,,https://fr.wikipedia.org/wiki/Augustin_Mansion
+Q2256564,Bernard de Give,1913,2020,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,Belgique,,https://fr.wikipedia.org/wiki/Bernard_de_Give
+Q2820977,Abdelaziz Benabdallah,1923,2012,XXe–XXIe siècles,1,1,0,0.001813,Autres courants & écoles périphériques,Maroc,,https://fr.wikipedia.org/wiki/Abdelaziz_Benabdallah
+Q55978606,Mohamed b. A. Benchekroun,1932,2022,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,Maroc,,https://www.wikidata.org/wiki/Q55978606
+Q2821183,Abdelmalek Sayad,1933,1998,XXe–XXIe siècles,1,1,0,0.001063,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,,https://fr.wikipedia.org/wiki/Abdelmalek_Sayad
+Q2821533,Abel Rey,1873,1940,XIXe siècle,1,1,0,0.006912,"Épistémologie historique (Gaston Bachelard, Abel Rey)",France,épistémologie historique,https://fr.wikipedia.org/wiki/Abel_Rey
+Q3570731,Xavier Léon,1868,1935,XIXe siècle,1,0,1,0.000980,"Rationalisme (René Descartes, Marin Mersenne)",France,,https://fr.wikipedia.org/wiki/Xavier_L%C3%A9on
+Q6795786,Maximilien Winter,1871,1935,XIXe siècle,1,0,1,0.000980,"Rationalisme (René Descartes, Marin Mersenne)",France,,https://en.wikipedia.org/wiki/Maximilien_Winter
+Q840630,Élie Halévy,1870,1937,XIXe siècle,1,0,1,0.000980,"Rationalisme (René Descartes, Marin Mersenne)",France,,https://fr.wikipedia.org/wiki/%C3%89lie_Hal%C3%A9vy
+Q2851009,Anne Cauquelin,1926,,XXe–XXIe siècles,1,1,0,0.001813,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Anne_Cauquelin
+Q15430808,Olivier Auber,1960,,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Olivier_Auber
+Q2851084,Anne Fagot-Largeault,1938,,XXe–XXIe siècles,1,1,0,0.001813,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Anne_Fagot-Largeault
+Q20933558,Marie-Hélène Parizeau,1959,,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,Canada,,https://fr.wikipedia.org/wiki/Marie-H%C3%A9l%C3%A8ne_Parizeau
+Q2853788,Antoine Charma,1801,1869,XIXe siècle,1,1,0,0.001813,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Antoine_Charma
+Q713601,Joachim Menant,1820,1899,XIXe siècle,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Joachim_Menant
+Q289478,Étienne Cabet,1788,1856,Époque moderne (XVIe–XVIIIe),1,1,0,0.001397,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",France,Charbonnerie,https://fr.wikipedia.org/wiki/%C3%89tienne_Cabet
+Q2897678,Bernard Charbonneau,1910,1996,XXe–XXIe siècles,1,1,0,0.001235,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,décroissance | écologie politique,https://fr.wikipedia.org/wiki/Bernard_Charbonneau
+Q124743834,Louis de Diesbach,,,Époque non datée,1,0,1,0.000980,"Structuralisme (Maurice Merleau-Ponty, Simone Weil)",Belgique,,https://www.wikidata.org/wiki/Q124743834
+Q294100,Jacques-Bénigne Bossuet,1627,1704,Époque moderne (XVIe–XVIIIe),1,1,0,0.001728,"Rationalisme (René Descartes, Marin Mersenne)",France,,https://fr.wikipedia.org/wiki/Jacques-B%C3%A9nigne_Bossuet
+Q3027018,Didier Franck,1947,,XXe–XXIe siècles,1,1,0,0.001188,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Didier_Franck
+Q3055498,Raymond Ruyer,1902,1987,XXe–XXIe siècles,1,1,0,0.001348,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",France,,https://fr.wikipedia.org/wiki/Raymond_Ruyer
+Q3069070,Fernand Brunner,1920,1991,XXe–XXIe siècles,1,1,0,0.001813,Autres courants & écoles périphériques,Suisse,,https://fr.wikipedia.org/wiki/Fernand_Brunner
+Q3105614,Gilbert Boss,1953,,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,Canada | Suisse,,https://fr.wikipedia.org/wiki/Gilbert_Boss
+Q309854,Joseph de Maistre,1753,1821,Époque moderne (XVIe–XVIIIe),1,1,0,0.001813,Autres courants & écoles périphériques,royaume de Sardaigne,,https://fr.wikipedia.org/wiki/Joseph_de_Maistre
+Q28105192,Dimitris Michalopoulos,1952,,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,Grèce,Épire du Nord,https://fr.wikipedia.org/wiki/Dimitris_Michalopoulos
+Q2977201,Claude Clerselier,1614,1684,Époque moderne (XVIe–XVIIIe),1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Claude_Clerselier
+Q542992,Pascal Engel,1954,,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Pascal_Engel
+Q66256426,Dominique Raynaud,1961,,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Dominique_Raynaud
+Q547086,Tristan Garcia,1981,,XXe–XXIe siècles,1,0,1,0.000980,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",France,,https://fr.wikipedia.org/wiki/Tristan_Garcia
+Q1755295,Robert Redeker,1954,,XXe–XXIe siècles,1,0,1,0.000980,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://fr.wikipedia.org/wiki/Robert_Redeker
+Q3131573,Henri Marion,1846,1896,XIXe siècle,1,1,0,0.001813,Autres courants & écoles périphériques,France,pragmatisme,https://fr.wikipedia.org/wiki/Henri_Marion
+Q52723313,Paulin Malapert,1862,1937,XIXe siècle,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Paulin_Malapert
+Q313379,Algirdas Julien Greimas,1917,1992,XXe–XXIe siècles,1,1,0,0.001397,Autres courants & écoles périphériques,France,École sémiotique de Paris,https://fr.wikipedia.org/wiki/Algirdas_Julien_Greimas
+Q313581,Nicolae Iorga,1871,1940,XIXe siècle,1,1,0,0.001751,Autres courants & écoles périphériques,royaume de Roumanie | Principautés unies de Moldavie et de Valachie,,https://fr.wikipedia.org/wiki/Nicolae_Iorga
+Q1457834,André Neher,1914,1988,XXe–XXIe siècles,1,0,1,0.000980,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://fr.wikipedia.org/wiki/Andr%C3%A9_Neher
+Q3158638,Jacques Darriulat,1946,,XXe–XXIe siècles,1,1,0,0.001397,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Jacques_Darriulat
+Q3165157,Jean-Claude Passeron,1930,2026,XXe–XXIe siècles,1,1,0,0.001063,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,,https://fr.wikipedia.org/wiki/Jean-Claude_Passeron
+Q3165548,Jean-François Courtine,1944,,XXe–XXIe siècles,1,1,0,0.001188,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Courtine
+Q3166708,Jean-Louis Chrétien,1952,2019,XXe–XXIe siècles,1,1,0,0.001258,"Droits humains (Jacques Maritain, Henry Corbin)",France,,https://fr.wikipedia.org/wiki/Jean-Louis_Chr%C3%A9tien
+Q334973,Félicité de La Mennais,1782,1854,Époque moderne (XVIe–XVIIIe),1,0,1,0.000980,"Positivisme (Auguste Comte, Émile Durkheim)",France,,https://fr.wikipedia.org/wiki/F%C3%A9licit%C3%A9_de_La_Mennais
+Q1684891,Jean-Gérard Bursztein,1945,,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Jean-G%C3%A9rard_Bursztein
+Q93226324,Vincent Jullien,1953,,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,France,Jeunesse étudiante chrétienne,https://fr.wikipedia.org/wiki/Vincent_Jullien
+Q3167641,Jean-Marie Domenach,1922,1997,XXe–XXIe siècles,1,0,1,0.000980,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://fr.wikipedia.org/wiki/Jean-Marie_Domenach
+Q321390,Adam du Petit-Pont,1100,1181,Moyen Âge,1,1,0,0.001813,Autres courants & écoles périphériques,France | royaume d'Angleterre,,https://fr.wikipedia.org/wiki/Adam_du_Petit-Pont
+Q3109731,Godefroy de Saint-Victor,1125,1194,Moyen Âge,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Godefroy_de_Saint-Victor
+Q17296722,Hélène Metzger,1889,1944,XIXe siècle,1,0,1,0.000980,"Positivisme (Auguste Comte, Émile Durkheim)",France,,https://fr.wikipedia.org/wiki/H%C3%A9l%C3%A8ne_Metzger
+Q3262383,Louis Jugnet,1913,1973,XXe–XXIe siècles,1,1,0,0.001258,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/Louis_Jugnet
+Q3265565,Lucien Jerphagnon,1921,2011,XXe–XXIe siècles,1,1,0,0.001188,"Structuralisme (Maurice Merleau-Ponty, Simone Weil)",France,,https://fr.wikipedia.org/wiki/Lucien_Jerphagnon
+Q3271303,Léon Robin,1866,1947,XIXe siècle,1,1,0,0.001397,"Rationalisme (René Descartes, Marin Mersenne)",France,,https://fr.wikipedia.org/wiki/L%C3%A9on_Robin
+Q3309626,Michel Fichant,1941,,XXe–XXIe siècles,1,1,0,0.001188,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Michel_Fichant
+Q3311076,Michel Villey,1914,1988,XXe–XXIe siècles,1,1,0,0.001397,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Michel_Villey
+Q331856,Josef Hoëné-Wronski,1776,1853,Époque moderne (XVIe–XVIIIe),1,1,0,0.001813,Autres courants & écoles périphériques,France | Empire russe | république des Deux Nations,,https://fr.wikipedia.org/wiki/Josef_Ho%C3%ABn%C3%A9-Wronski
+Q19918316,Lazare Auger,1798,1874,XIXe siècle,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://www.wikidata.org/wiki/Q19918316
+Q3339958,Nicolas-François Canard,1754,1833,Époque moderne (XVIe–XVIIIe),1,1,0,0.002672,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",France,,https://fr.wikipedia.org/wiki/Nicolas-Fran%C3%A7ois_Canard
+Q3369952,Patrick Wotling,1953,,XXe–XXIe siècles,1,1,0,0.001397,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Patrick_Wotling
+Q3372373,Paul Vignaux,1904,1987,XXe–XXIe siècles,1,1,0,0.001397,"Structuralisme (Maurice Merleau-Ponty, Simone Weil)",France,,https://fr.wikipedia.org/wiki/Paul_Vignaux_(philosophe)
+Q3385968,Pierre Livet,1945,,XXe–XXIe siècles,1,1,0,0.001813,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Pierre_Livet
+Q27075250,Jean Dubray,1935,,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Jean_Dubray
+Q3426759,René Poirier,1900,1995,XXe–XXIe siècles,1,1,0,0.001300,"Épistémologie historique (Gaston Bachelard, Abel Rey)",France,,https://fr.wikipedia.org/wiki/Ren%C3%A9_Poirier
+Q3434946,Robert Desgabets,1610,1678,Époque moderne (XVIe–XVIIIe),1,1,0,0.001397,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Robert_Desgabets
+Q3440020,Roland Dalbiez,1893,1976,XIXe siècle,1,1,0,0.001751,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/Roland_Dalbiez
+Q3174547,Jean Saphary,1797,1865,XIXe siècle,1,0,1,0.000980,"Romantisme (Victor Cousin, Étienne Bonnot de Condillac)",France,,https://fr.wikipedia.org/wiki/Jean_Saphary
+Q351318,Eugène Dupréel,1879,1967,XIXe siècle,1,1,0,0.002521,Autres courants & écoles périphériques,Belgique,,https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Dupr%C3%A9el
+Q353668,Guillaume Budé,1467,1540,Époque moderne (XVIe–XVIIIe),1,1,0,0.001813,Autres courants & écoles périphériques,royaume de France,,https://fr.wikipedia.org/wiki/Guillaume_Bud%C3%A9
+Q432077,François Douaren,1509,1559,Époque moderne (XVIe–XVIIIe),1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Douaren
+Q16027347,Auguste Diès,1875,1958,XIXe siècle,1,0,1,0.000980,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/Auguste_Di%C3%A8s
+Q356513,Jacques Lefèvre d'Étaples,1450,1536,Époque moderne (XVIe–XVIIIe),1,1,0,0.001813,Autres courants & écoles périphériques,royaume de France,,https://fr.wikipedia.org/wiki/Jacques_Lef%C3%A8vre_d%27%C3%89taples
+Q1066534,Charles de Bovelles,1479,1553,Époque moderne (XVIe–XVIIIe),1,0,1,0.000980,Autres courants & écoles périphériques,royaume de France,,https://fr.wikipedia.org/wiki/Charles_de_Bovelles
+Q3298687,Mathieu Béroalde,1520,1576,Époque moderne (XVIe–XVIIIe),1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Mathieu_B%C3%A9roalde
+Q948156,Guillaume Postel,1510,1581,Époque moderne (XVIe–XVIIIe),1,0,1,0.000980,Autres courants & écoles périphériques,royaume de France,,https://fr.wikipedia.org/wiki/Guillaume_Postel
+Q2965608,Christian Ruby,1950,,XXe–XXIe siècles,1,0,1,0.000980,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",France,émancipation,https://fr.wikipedia.org/wiki/Christian_Ruby
+Q3588560,Émile Hennequin,1858,1888,XIXe siècle,1,1,0,0.001397,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/%C3%89mile_Hennequin_(%C3%A9crivain)
+Q3370495,Paul Archambault,1883,1950,XIXe siècle,1,0,1,0.000980,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://fr.wikipedia.org/wiki/Paul_Archambault
+Q370389,Louis Marin,1931,1992,XXe–XXIe siècles,1,1,0,0.001381,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://fr.wikipedia.org/wiki/Louis_Marin_(philosophe)
+Q3123686,Géraldine Muhlmann,1972,,XXe–XXIe siècles,1,0,1,0.000980,"Structuralisme (Maurice Merleau-Ponty, Simone Weil)",France,philosophie continentale,https://fr.wikipedia.org/wiki/G%C3%A9raldine_Muhlmann
+Q37327,Samuel Beckett,1906,1989,XXe–XXIe siècles,1,1,0,0.001460,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",Irlande | France,nouveau roman,https://fr.wikipedia.org/wiki/Samuel_Beckett
+Q2853947,Antoine Fouquelin,,1561,Époque moderne (XVIe–XVIIIe),1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Antoine_Fouquelin
+Q7090119,Omer Talon,1510,1562,Époque moderne (XVIe–XVIIIe),1,0,1,0.000980,Autres courants & écoles périphériques,France,humanisme de la Renaissance,https://fr.wikipedia.org/wiki/Omer_Talon_(1510-1562)
+Q3934098,Jean Henri Boecler,1611,1672,Époque moderne (XVIe–XVIIIe),1,1,0,0.001728,"Rationalisme (René Descartes, Marin Mersenne)",France,,https://fr.wikipedia.org/wiki/Jean_Henri_Boecler
+Q602192,Ioan Petru Culianu,1950,1991,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,Roumanie,,https://en.wikipedia.org/wiki/Ioan_Petru_Culianu
+Q102377884,Joseph Baruzi,1876,1952,XIXe siècle,1,0,1,0.000980,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://www.wikidata.org/wiki/Q102377884
+Q189564,Pierre Teilhard de Chardin,1881,1955,XIXe siècle,1,0,1,0.000980,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/Pierre_Teilhard_de_Chardin
+Q1898915,Albert Thibaudet,1874,1936,XIXe siècle,1,0,1,0.000980,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/Albert_Thibaudet
+Q87292,Jean Gebser,1905,1973,XXe–XXIe siècles,1,0,1,0.000980,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",Suisse | Allemagne,,https://fr.wikipedia.org/wiki/Jean_Gebser
+Q3084343,François Dagognet,1924,2015,XXe–XXIe siècles,1,0,1,0.000980,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,,https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Dagognet
+Q3154750,Isaac Joseph,1943,2004,XXe–XXIe siècles,1,0,1,0.000980,"Philosophie continentale (Henri Bergson, Félix Ravaisson)",France,École de Chicago,https://fr.wikipedia.org/wiki/Isaac_Joseph
+Q3588744,Émile Saisset,1814,1863,XIXe siècle,1,0,1,0.000980,"Romantisme (Victor Cousin, Étienne Bonnot de Condillac)",France,,https://fr.wikipedia.org/wiki/%C3%89mile_Saisset
+Q565381,Paul Janet,1823,1899,XIXe siècle,1,0,1,0.000980,"Romantisme (Victor Cousin, Étienne Bonnot de Condillac)",France,éclectisme,https://fr.wikipedia.org/wiki/Paul_Janet_(philosophe)
+Q1748370,Yves Charles Zarka,1950,,XXe–XXIe siècles,1,0,1,0.000980,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,,https://fr.wikipedia.org/wiki/Yves_Charles_Zarka
+Q712946,Jacques Barzun,1907,2012,XXe–XXIe siècles,1,0,1,0.000980,"Rationalisme (René Descartes, Marin Mersenne)",États-Unis | France,,https://fr.wikipedia.org/wiki/Jacques_Barzun
+Q453365,Amaury de Chartres,1150,1206,Moyen Âge,1,1,0,0.001813,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Amaury_de_Chartres
+Q1244262,David de Dinant,1160,1217,Moyen Âge,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/David_de_Dinant
+Q1493020,Michel Meyer,1950,2022,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,Belgique,,https://fr.wikipedia.org/wiki/Michel_Meyer_(philosophe)
+Q126002770,André Goupil-Vardon,1902,1992,XXe–XXIe siècles,1,0,1,0.000980,"Droits humains (Jacques Maritain, Henry Corbin)",France,,https://www.wikidata.org/wiki/Q126002770
+Q15732338,Roger Verneaux,1906,1997,XXe–XXIe siècles,1,0,1,0.000980,"Droits humains (Jacques Maritain, Henry Corbin)",France,,https://fr.wikipedia.org/wiki/Roger_Verneaux
+Q72790,Victoria Ocampo,1890,1979,XIXe siècle,1,0,1,0.000980,"Droits humains (Jacques Maritain, Henry Corbin)",Argentine,,https://fr.wikipedia.org/wiki/Victoria_Ocampo
+Q2965357,Christian Jambet,1949,,XXe–XXIe siècles,1,0,1,0.000980,"Droits humains (Jacques Maritain, Henry Corbin)",France,,https://fr.wikipedia.org/wiki/Christian_Jambet
+Q5941667,Christian Bonaud,1957,2019,XXe–XXIe siècles,1,0,1,0.000980,"Droits humains (Jacques Maritain, Henry Corbin)",France,philosophie islamique,https://fr.wikipedia.org/wiki/Christian_Bonaud
+Q468097,Désiré-Joseph Mercier,1851,1926,XIXe siècle,1,1,0,0.001813,Autres courants & écoles périphériques,Belgique,néothomisme,https://fr.wikipedia.org/wiki/D%C3%A9sir%C3%A9-Joseph_Mercier
+Q117005826,Théodore Fontaine,1858,1898,XIXe siècle,1,0,1,0.000980,Autres courants & écoles périphériques,Belgique,,https://www.wikidata.org/wiki/Q117005826
+Q5371547,Émile Dantinne,1884,1969,XIXe siècle,1,0,1,0.000980,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",,,https://en.wikipedia.org/wiki/%C3%89mile_Dantinne
+Q60176580,Henri Delaage,1825,1882,XIXe siècle,1,0,1,0.000980,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",France,occultisme | martinisme,https://fr.wikipedia.org/wiki/Henri_Delaage
+Q474107,Pierre Aubenque,1929,2020,XXe–XXIe siècles,1,1,0,0.001397,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Pierre_Aubenque
+Q111050412,Valentin Husson,1988,,XXe–XXIe siècles,1,0,1,0.000980,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,,https://www.wikidata.org/wiki/Q111050412
+Q2897472,Bernard Baas,1950,,XXe–XXIe siècles,1,0,1,0.000980,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,philosophie occidentale | philosophie contemporaine,https://fr.wikipedia.org/wiki/Bernard_Baas
+Q513448,Lucien Goldmann,1913,1970,XXe–XXIe siècles,1,1,0,0.001258,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France | Roumanie,marxisme,https://fr.wikipedia.org/wiki/Lucien_Goldmann
+Q51391017,Jean-Louis Gardies,1925,2004,XXe–XXIe siècles,1,1,0,0.001813,Autres courants & écoles périphériques,France,,https://www.wikidata.org/wiki/Q51391017
+Q106632503,Jean-Claude Dumoncel,1944,,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Jean-Claude_Dumoncel
+Q523113,Bernard Silvestre,1085,1160,Moyen Âge,1,1,0,0.001188,"Scolastique (Anselme de Cantorbéry, Guillaume de Champeaux)",France,,https://fr.wikipedia.org/wiki/Bernard_Silvestre
+Q529302,Fulbert de Chartres,960,1028,Moyen Âge,1,1,0,0.001813,Autres courants & écoles périphériques,royaume de France,,https://fr.wikipedia.org/wiki/Fulbert_de_Chartres
+Q435006,Bérenger de Tours,998,1088,Moyen Âge,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/B%C3%A9renger_de_Tours
+Q537924,Raoul Vaneigem,1934,2026,XXe–XXIe siècles,1,1,0,0.001188,"Structuralisme (Maurice Merleau-Ponty, Simone Weil)",Belgique,Internationale situationniste,https://fr.wikipedia.org/wiki/Raoul_Vaneigem
+Q54932207,Georges Bastide,1901,1969,XXe–XXIe siècles,1,1,0,0.001813,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Georges_Bastide
+Q3171013,Jean Brun,1919,1994,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Jean_Brun_(philosophe)
+Q55018249,Samuel Bochart,1599,1667,Époque moderne (XVIe–XVIIIe),1,1,0,0.002521,Autres courants & écoles périphériques,royaume de France,,https://fr.wikipedia.org/wiki/Samuel_Bochart
+Q55553912,Philibert Fezaye,1600,1649,Époque moderne (XVIe–XVIIIe),1,1,0,0.003157,"Rationalisme (René Descartes, Marin Mersenne)",royaume de France,,https://www.wikidata.org/wiki/Q55553912
+Q55712954,Jean Laporte,1886,1948,XIXe siècle,1,1,0,0.002383,"Structuralisme (Maurice Merleau-Ponty, Simone Weil)",France,,https://fr.wikipedia.org/wiki/Jean_Laporte_(philosophe)
+Q282132,Charles Andler,1866,1933,XIXe siècle,1,0,1,0.000980,"Romantisme (Victor Cousin, Étienne Bonnot de Condillac)",France,,https://fr.wikipedia.org/wiki/Charles_Andler
+Q7192119,Pierre Cally,1630,1709,Époque moderne (XVIe–XVIIIe),1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Pierre_Cally
+Q601475,Maurice de Gandillac,1906,2006,XXe–XXIe siècles,1,1,0,0.001348,"Philosophie occidentale (Baruch Spinoza, Gilles Deleuze)",France,,https://fr.wikipedia.org/wiki/Maurice_de_Gandillac
+Q601482,Georges Politzer,1903,1942,XXe–XXIe siècles,1,1,0,0.001813,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Georges_Politzer
+Q3265723,Lucien Sève,1926,2020,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,France,philosophie occidentale,https://fr.wikipedia.org/wiki/Lucien_S%C3%A8ve
+Q60887,Jeremy Bentham,1748,1832,Époque moderne (XVIe–XVIIIe),1,1,0,0.001813,Autres courants & écoles périphériques,France | royaume de Grande-Bretagne | Royaume-Uni de Grande-Bretagne et d'Irlande,utilitarisme,https://fr.wikipedia.org/wiki/Jeremy_Bentham
+Q190302,Claude-Adrien Helvétius,1715,1771,Époque moderne (XVIe–XVIIIe),1,0,1,0.000980,Autres courants & écoles périphériques,France,athéisme,https://fr.wikipedia.org/wiki/Claude-Adrien_Helv%C3%A9tius
+Q610255,Michel Henry,1922,2002,XXe–XXIe siècles,1,1,0,0.001188,"Personnalisme (Emmanuel Levinas, Jacob Gordin)",France,,https://fr.wikipedia.org/wiki/Michel_Henry
+Q6171210,Jean Molino,1931,2024,XXe–XXIe siècles,1,1,0,0.001813,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Jean_Molino
+Q1161507,Jean-Jacques Nattiez,1945,,XXe–XXIe siècles,1,0,1,0.000980,Autres courants & écoles périphériques,Canada | France,,https://fr.wikipedia.org/wiki/Jean-Jacques_Nattiez
+Q23926326,Gilles Hanus,1966,,XXe–XXIe siècles,1,0,1,0.000980,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,,https://fr.wikipedia.org/wiki/Gilles_Hanus
+Q551894,René-Louis de Girardin,1735,1808,Époque moderne (XVIe–XVIIIe),1,0,1,0.000980,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",France,jardin à l'anglaise,https://fr.wikipedia.org/wiki/Ren%C3%A9-Louis_de_Girardin
+Q939629,Dimitri Kitsikis,1935,2021,XXe–XXIe siècles,1,0,1,0.000980,"Anarchisme (Jean-Jacques Rousseau, Vladimir Soloviev)",Grèce,,https://fr.wikipedia.org/wiki/Dimitri_Kitsikis
+Q705666,Pierre Jean Georges Cabanis,1757,1808,Époque moderne (XVIe–XVIIIe),1,1,0,0.006817,"Positivisme (Auguste Comte, Émile Durkheim)",France,,https://fr.wikipedia.org/wiki/Pierre_Jean_Georges_Cabanis
+Q707285,Jacques Cujas,1522,1590,Époque moderne (XVIe–XVIIIe),1,1,0,0.001813,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Jacques_Cujas
+Q3387795,Pierre du Faur de Saint-Jory,1532,1600,Époque moderne (XVIe–XVIIIe),1,0,1,0.000980,Autres courants & écoles périphériques,royaume de France,,https://fr.wikipedia.org/wiki/Pierre_du_Faur_de_Saint-Jory
+Q708473,Isidore Isou,1925,2007,XXe–XXIe siècles,1,1,0,0.002208,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France | Roumanie,lettrisme,https://fr.wikipedia.org/wiki/Isidore_Isou
+Q686084,Marcel Déat,1894,1955,XIXe siècle,1,0,1,0.000980,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/Marcel_D%C3%A9at
+Q713743,Jean Grenier,1898,1971,XIXe siècle,1,1,0,0.001356,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,,https://fr.wikipedia.org/wiki/Jean_Grenier_(%C3%A9crivain)
+Q1871956,Louis Sala-Molins,1935,,XXe–XXIe siècles,1,0,1,0.000980,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",Espagne | France,,https://fr.wikipedia.org/wiki/Louis_Sala-Molins
+Q541807,Xavier Tilliette,1921,2018,XXe–XXIe siècles,1,0,1,0.000980,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/Xavier_Tilliette
+Q5133019,Clifford Orwin,1947,,XXe–XXIe siècles,1,0,1,0.000980,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",Canada | États-Unis,,https://en.wikipedia.org/wiki/Clifford_Orwin
+Q664619,Rémi Brague,1947,,XXe–XXIe siècles,1,0,1,0.000980,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/R%C3%A9mi_Brague
+Q81082,Henri Poincaré,1854,1912,XIXe siècle,1,1,0,0.001073,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/Henri_Poincar%C3%A9
+Q817484,Benjamin Fondane,1898,1944,XIXe siècle,1,1,0,0.001258,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France | Roumanie,,https://fr.wikipedia.org/wiki/Benjamin_Fondane
+Q615260,Guillaume de Conches,1080,1154,Moyen Âge,1,0,1,0.000980,"Scolastique (Anselme de Cantorbéry, Guillaume de Champeaux)",royaume de France,,https://fr.wikipedia.org/wiki/Guillaume_de_Conches
+Q809420,Prosper Enfantin,1796,1864,XIXe siècle,1,0,1,0.000980,"Positivisme (Auguste Comte, Émile Durkheim)",France,saint-simonisme,https://fr.wikipedia.org/wiki/Prosper_Enfantin
+Q123565,Charles Bonnet,1720,1793,Époque moderne (XVIe–XVIIIe),1,0,1,0.000980,"Rationalisme (René Descartes, Marin Mersenne)",République de Genève,,https://fr.wikipedia.org/wiki/Charles_Bonnet_(naturaliste)
+Q919044,Bénédict Morel,1809,1873,XIXe siècle,1,1,0,0.001813,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/B%C3%A9n%C3%A9dict_Morel
+Q294572,Gustave Le Bon,1841,1931,XIXe siècle,1,0,1,0.000980,Autres courants & écoles périphériques,France,,https://fr.wikipedia.org/wiki/Gustave_Le_Bon
+Q1388233,François Poullain de La Barre,1647,1723,Époque moderne (XVIe–XVIIIe),1,0,1,0.000980,"Rationalisme (René Descartes, Marin Mersenne)",France | République de Genève,,https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Poullain_de_La_Barre
+Q18197541,René Fédé,1645,1716,Époque moderne (XVIe–XVIIIe),1,0,1,0.000980,"Rationalisme (René Descartes, Marin Mersenne)",France,,https://fr.wikipedia.org/wiki/Ren%C3%A9_F%C3%A9d%C3%A9
+Q6265864,Jean de La Rochelle,1190,1245,Moyen Âge,1,0,1,0.000980,"Scolastique (Anselme de Cantorbéry, Guillaume de Champeaux)",France,scolastique,https://fr.wikipedia.org/wiki/Jean_de_La_Rochelle
+Q3371882,Paul Mouy,1888,1946,XIXe siècle,1,0,1,0.000980,"Philosophie continentale (Léon Brunschvicg, Alexandre Kojève)",France,,https://fr.wikipedia.org/wiki/Paul_Mouy
+Q965524,Pierre-Paul Royer-Collard,1763,1845,Époque moderne (XVIe–XVIIIe),1,1,0,0.005865,"Romantisme (Victor Cousin, Étienne Bonnot de Condillac)",France,,https://fr.wikipedia.org/wiki/Pierre-Paul_Royer-Collard
+Q972152,Pierre Hadot,1922,2010,XXe–XXIe siècles,1,1,0,0.001231,"Philosophie continentale (Jean-Paul Sartre, Claude Lévi-Strauss)",France,,https://fr.wikipedia.org/wiki/Pierre_Hadot

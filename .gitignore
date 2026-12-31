@@ -1,0 +1,14 @@
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Cache brut SPARQL (volumineux, régénérable)
+data/raw_cache/
+
+# Fichiers système / éditeur
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,23 @@
+services:
+  graphe-philosophes:
+    build:
+      context: .
+      target: web
+    image: graphe-philosophes:latest
+    container_name: graphe-philosophes-web
+    ports:
+      - "8000:80"
+    restart: unless-stopped
+
+  # Service optionnel à la demande pour réextraire Wikidata sans Python local :
+  # docker compose --profile generate run --rm generator --force
+  generator:
+    build:
+      context: .
+      target: generator
+    image: graphe-philosophes-generator:latest
+    profiles:
+      - generate
+    volumes:
+      - ./data:/app/data
+      - ./exports:/app/exports

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Influence des philosophes — Cartographie des filiations intellectuelles</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <!-- Barre supérieure -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">Φ</div>
+      <div>
+        <h1>Influence des philosophes</h1>
+        <p class="subtitle" id="dataset-subtitle">Cartographie des filiations intellectuelles extraite de Wikidata</p>
+      </div>
+    </div>
+
+    <!-- Sélecteur de version (Française vs Toutes langues confondues vs Sphère francophone) -->
+    <nav class="dataset-switcher" aria-label="Choix du corpus">
+      <button class="ds-btn active" data-dataset="fr" title="Philosophes disposant d'un article sur Wikipédia en français">
+        Version Française <span class="badge" id="count-fr">…</span>
+      </button>
+      <button class="ds-btn" data-dataset="all" title="Tous les philosophes connectés sur Wikidata, toutes langues et éditions Wikipédia confondues">
+        Toutes langues confondues <span class="badge" id="count-all">…</span>
+      </button>
+      <button class="ds-btn" data-dataset="francophone" title="Focus sur les philosophes d'expression française">
+        Sphère Francophone <span class="badge" id="count-francophone">…</span>
+      </button>
+    </nav>
+
+    <div class="top-actions">
+      <button id="btn-theme" class="icon-btn" title="Basculer entre le thème clair (Coppelia/Gephi) et le thème sombre">
+        <span id="theme-label">Thème sombre</span>
+      </button>
+      <button id="btn-export-svg" class="icon-btn" title="Télécharger la vue actuelle en format vectoriel SVG (zoom infini, éditable dans Inkscape / Illustrator)">
+        Exporter SVG
+      </button>
+      <button id="btn-export-png" class="primary-btn" title="Télécharger une image haute définition (4K) du graphe actuel">
+        Exporter PNG HD
+      </button>
+    </div>
+  </header>
+
+  <!-- Zone principale -->
+  <main class="workspace">
+    <!-- Panneau gauche : Recherche, filtres et légende des courants -->
+    <aside class="panel left-panel" id="left-panel">
+      <section class="control-group search-section">
+        <label for="search-input">Rechercher un philosophe</label>
+        <div class="search-box">
+          <input
+            type="text"
+            id="search-input"
+            placeholder="Ex. Platon, Descartes, Nietzsche, Confucius…"
+            autocomplete="off"
+          />
+          <button id="search-clear" class="clear-btn" title="Effacer" hidden>×</button>
+          <ul id="search-results" class="search-dropdown" hidden></ul>
+        </div>
+      </section>
+
+      <section class="control-group">
+        <div class="slider-header">
+          <label for="min-degree">Connexions minimales</label>
+          <span class="pill-value" id="min-degree-val">3</span>
+        </div>
+        <input type="range" id="min-degree" min="1" max="20" step="1" value="3" />
+        <p class="hint">Coppelia masque &lt; 4 liens par défaut. Glissez sur <strong>1</strong> pour afficher tous les philosophes.</p>
+      </section>
+
+      <section class="control-group">
+        <label for="size-metric">Taille des nœuds &amp; noms selon</label>
+        <select id="size-metric">
+          <option value="degree">Connexions totales (Degré — Coppelia)</option>
+          <option value="out_degree">Postérité directe (Philosophes influencés)</option>
+          <option value="pagerank">Influence globale (PageRank direct + indirect)</option>
+        </select>
+      </section>
+
+      <section class="control-group">
+        <label for="era-filter">Période historique</label>
+        <select id="era-filter">
+          <option value="ALL">Toutes les époques</option>
+          <option value="Antiquité">Antiquité (&lt; 500)</option>
+          <option value="Moyen Âge">Moyen Âge (500 – 1450)</option>
+          <option value="Époque moderne (XVIe–XVIIIe)">Époque moderne (1450 – 1789)</option>
+          <option value="XIXe siècle">XIXe siècle (1789 – 1900)</option>
+          <option value="XXe–XXIe siècles">XXe – XXIe siècles (1900+)</option>
+          <option value="Époque non datée">Dates non renseignées</option>
+        </select>
+      </section>
+
+      <section class="control-group toggles-row">
+        <label class="checkbox-label">
+          <input type="checkbox" id="chk-curved" checked />
+          <span>Courbes de Gephi (arêtes courbées)</span>
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" id="chk-arrows" checked />
+          <span>Flèches directionnelles d'influence</span>
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" id="chk-only-franco" />
+          <span>Surligner les philosophes francophones</span>
+        </label>
+      </section>
+
+      <section class="control-group stats-bar">
+        <div>
+          <span class="stat-num" id="visible-nodes">0</span>
+          <span class="stat-lbl">philosophes affichés</span>
+        </div>
+        <div>
+          <span class="stat-num" id="visible-edges">0</span>
+          <span class="stat-lbl">liens visibles</span>
+        </div>
+      </section>
+
+      <section class="control-group communities-section">
+        <div class="comm-header">
+          <label>Courants &amp; communautés (Louvain)</label>
+          <button id="btn-reset-comm" class="link-btn" hidden>Tout afficher</button>
+        </div>
+        <ul id="community-list" class="community-list"></ul>
+      </section>
+
+      <section class="control-group exports-box">
+        <label>Fichiers Gephi &amp; Données</label>
+        <div class="export-links">
+          <a id="dl-svg" href="exports/philosophes_fr.svg" download class="chip-link">Poster .SVG</a>
+          <a id="dl-gexf" href="exports/philosophes_fr.gexf" download class="chip-link">.GEXF (Gephi)</a>
+          <a id="dl-csv" href="exports/philosophes_fr_edges.csv" download class="chip-link">Arêtes .CSV</a>
+          <a id="dl-nodes-csv" href="exports/philosophes_fr_nodes.csv" download class="chip-link">Nœuds .CSV</a>
+        </div>
+      </section>
+    </aside>
+
+    <!-- Zone centrale : Graphe Canvas haute performance -->
+    <section class="canvas-stage" id="canvas-stage">
+      <canvas id="graph-canvas"></canvas>
+
+      <!-- Contrôles de caméra flottants -->
+      <div class="zoom-controls" aria-label="Contrôles de vue">
+        <button id="btn-zoom-in" title="Zoomer (+)">+</button>
+        <button id="btn-zoom-out" title="Dézoomer (−)">−</button>
+        <button id="btn-zoom-reset" title="Recentrer la vue">⌂</button>
+      </div>
+
+      <!-- Infobulle au survol -->
+      <div id="hover-tooltip" class="hover-tooltip" hidden></div>
+
+      <!-- Indicateur de chargement -->
+      <div id="loading-overlay" class="loading-overlay">
+        <div class="spinner"></div>
+        <p id="loading-msg">Chargement du graphe philosophique…</p>
+      </div>
+    </section>
+
+    <!-- Panneau droit : Fiche détaillée d'un philosophe sélectionné -->
+    <aside class="panel right-panel" id="right-panel" hidden>
+      <div class="inspector-header">
+        <div>
+          <span class="era-tag" id="insp-era">Antiquité</span>
+          <h2 id="insp-name">Platon</h2>
+          <p class="insp-dates" id="insp-dates">427 av. J.-C. – 347 av. J.-C.</p>
+        </div>
+        <button id="btn-close-inspector" class="close-btn" title="Fermer la fiche">×</button>
+      </div>
+
+      <div class="inspector-body">
+        <div class="insp-portrait-wrap" id="insp-portrait-wrap" hidden>
+          <img id="insp-portrait" alt="Portrait du philosophe" loading="lazy" />
+        </div>
+
+        <p class="insp-desc" id="insp-desc"></p>
+
+        <div class="insp-extract" id="insp-extract" hidden></div>
+
+        <div class="insp-meta-tags" id="insp-tags"></div>
+
+        <div class="insp-metrics">
+          <div class="metric-card">
+            <span class="m-val" id="insp-out">0</span>
+            <span class="m-lbl">A influencé</span>
+          </div>
+          <div class="metric-card">
+            <span class="m-val" id="insp-in">0</span>
+            <span class="m-lbl">Influencé par</span>
+          </div>
+          <div class="metric-card">
+            <span class="m-val" id="insp-deg">0</span>
+            <span class="m-lbl">Degré total</span>
+          </div>
+        </div>
+
+        <div class="insp-links-row">
+          <a id="insp-wiki-link" href="#" target="_blank" rel="noopener noreferrer" class="ext-btn">
+            Lire sur Wikipédia ↗
+          </a>
+          <a id="insp-wd-link" href="#" target="_blank" rel="noopener noreferrer" class="ext-btn secondary">
+            Wikidata ↗
+          </a>
+        </div>
+
+        <div class="lineage-columns">
+          <div class="lineage-block">
+            <h3 class="lineage-title upstream">
+              <span class="dot upstream-dot"></span>
+              Influencé par (<span id="count-upstream">0</span>)
+            </h3>
+            <ul id="list-upstream" class="lineage-list"></ul>
+          </div>
+
+          <div class="lineage-block">
+            <h3 class="lineage-title downstream">
+              <span class="dot downstream-dot"></span>
+              A influencé (<span id="count-downstream">0</span>)
+            </h3>
+            <ul id="list-downstream" class="lineage-list"></ul>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Préchargement compatible ouverture locale directe (file://) comme serveur HTTP / GitHub Pages -->
+  <script src="data/graph_fr.js"></script>
+  <script src="data/graph_all.js"></script>
+  <script src="data/graph_francophone.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

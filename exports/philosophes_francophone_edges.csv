@@ -1,0 +1,600 @@
+﻿Source_ID,Target_ID,Philosophe_Source,Philosophe_Influence,Type_Relation,Weight
+Q101638,Q79969,Mary Wollstonecraft,Emma Goldman,influence,1
+Q1090702,Q3172934,Lucien Laberthonnière,Jean Lacroix,influence,1
+Q3172934,Q184169,Jean Lacroix,Louis Althusser,maitre_eleve,1
+Q3172934,Q3167641,Jean Lacroix,Jean-Marie Domenach,maitre_eleve,1
+Q123382,Q123413,Frithjof Schuon,Titus Burckhardt,influence,1
+Q123382,Q3170848,Frithjof Schuon,Jean Borella,influence,1
+Q123382,Q7146983,Frithjof Schuon,Patrick Laude,influence,1
+Q124065,Q3419113,Alexandre Vinet,Raoul Allier,influence,1
+Q126462,Q101638,Thomas Paine,Mary Wollstonecraft,influence,1
+Q12718,Q15948,Auguste Comte,Émile Durkheim,influence,1
+Q12718,Q275003,Auguste Comte,Alain,influence,1
+Q12718,Q3048,Auguste Comte,Charles Maurras,influence,1
+Q12718,Q3121359,Auguste Comte,Gustave d'Eichthal,maitre_eleve,1
+Q12718,Q324932,Auguste Comte,Lucien Lévy-Bruhl,influence,1
+Q12718,Q433741,Auguste Comte,Georges Canguilhem,influence,1
+Q12718,Q463441,Auguste Comte,Théodule-Armand Ribot,influence,1
+Q12718,Q981459,Auguste Comte,Pierre Laffitte,maitre_eleve,1
+Q15948,Q128126,Émile Durkheim,Claude Lévi-Strauss,influence,1
+Q15948,Q156268,Émile Durkheim,Pierre Bourdieu,influence,1
+Q15948,Q207359,Émile Durkheim,Georges Bataille,influence,1
+Q15948,Q295393,Émile Durkheim,Marcel Mauss,influence,1
+Q15948,Q324932,Émile Durkheim,Lucien Lévy-Bruhl,influence,1
+Q15948,Q326000,Émile Durkheim,Maurice Halbwachs,maitre_eleve,1
+Q15948,Q5621275,Émile Durkheim,Gustave Belot,influence,1
+Q275003,Q224029,Alain,André Maurois,influence,1
+Q275003,Q247016,Alain,André Comte-Sponville,influence,1
+Q275003,Q3172934,Alain,Jean Lacroix,influence,1
+Q275003,Q3308844,Alain,Michel Alexandre,maitre_eleve,1
+Q275003,Q3592076,Alain,Étienne Borne,maitre_eleve,1
+Q275003,Q433741,Alain,Georges Canguilhem,influence,1
+Q275003,Q51954763,Alain,Monette Martinet,maitre_eleve,1
+Q275003,Q5546769,Alain,Georges Bénézé,maitre_eleve,1
+Q275003,Q63485315,Alain,Jeanne Halbwachs,maitre_eleve,1
+Q3048,Q15407141,Charles Maurras,Yves Floucat,influence,1
+Q324932,Q17296722,Lucien Lévy-Bruhl,Hélène Metzger,influence,1
+Q433741,Q156268,Georges Canguilhem,Pierre Bourdieu,influence,1
+Q433741,Q184169,Georges Canguilhem,Louis Althusser,influence,1
+Q433741,Q184226,Georges Canguilhem,Gilles Deleuze,influence,1
+Q433741,Q289333,Georges Canguilhem,Étienne Balibar,maitre_eleve,1
+Q433741,Q30143889,Georges Canguilhem,Pierre Raymond,influence,1
+Q433741,Q3084343,Georges Canguilhem,François Dagognet,influence,1
+Q433741,Q3154750,Georges Canguilhem,Isaac Joseph,maitre_eleve,1
+Q433741,Q3166409,Georges Canguilhem,Jean-Jacques Salomon,maitre_eleve,1
+Q433741,Q44272,Georges Canguilhem,Michel Foucault,influence,1
+Q433741,Q51409458,Georges Canguilhem,Jean-Claude Margolin,maitre_eleve,1
+Q128126,Q1245071,Claude Lévi-Strauss,Marcel Detienne,influence,1
+Q128126,Q129228,Claude Lévi-Strauss,René Girard,influence,1
+Q128126,Q130631,Claude Lévi-Strauss,Jacques Derrida,influence,1
+Q128126,Q156268,Claude Lévi-Strauss,Pierre Bourdieu,influence,1
+Q128126,Q182847,Claude Lévi-Strauss,Jean Baudrillard,influence,1
+Q128126,Q184169,Claude Lévi-Strauss,Louis Althusser,influence,1
+Q128126,Q247016,Claude Lévi-Strauss,André Comte-Sponville,influence,1
+Q128126,Q380443,Claude Lévi-Strauss,Alain Finkielkraut,influence,1
+Q128126,Q44272,Claude Lévi-Strauss,Michel Foucault,influence,1
+Q128126,Q463151,Claude Lévi-Strauss,Pierre Clastres,influence,1
+Q128126,Q472206,Claude Lévi-Strauss,Jean-Pierre Vernant,influence,1
+Q129228,Q3091395,René Girard,Jean-Pierre Dupuy,influence,1
+Q130631,Q117744659,Jacques Derrida,Anne Alombert,influence,1
+Q130631,Q234964,Jacques Derrida,Hélène Cixous,influence,1
+Q130631,Q313509,Jacques Derrida,Bernard-Henri Lévy,maitre_eleve,1
+Q130631,Q383751,Jacques Derrida,Souleymane Bachir Diagne,maitre_eleve,1
+Q130631,Q432690,Jacques Derrida,Catherine Malabou,influence,1
+Q130631,Q503017,Jacques Derrida,Jean-Luc Nancy,influence,1
+Q130631,Q5515822,Jacques Derrida,Gabriel Rockhill,maitre_eleve,1
+Q130631,Q822727,Jacques Derrida,Bernard Stiegler,influence,1
+Q130631,Q852886,Jacques Derrida,François Laruelle,influence,1
+Q182847,Q322922,Jean Baudrillard,Jacques Ellul,influence,1
+Q184169,Q130631,Louis Althusser,Jacques Derrida,influence,1
+Q184169,Q184226,Louis Althusser,Gilles Deleuze,influence,1
+Q184169,Q247016,Louis Althusser,André Comte-Sponville,influence,1
+Q184169,Q289333,Louis Althusser,Étienne Balibar,influence,1
+Q184169,Q30143889,Louis Althusser,Pierre Raymond,influence,1
+Q184169,Q311005,Louis Althusser,Alain Badiou,influence,1
+Q184169,Q313509,Louis Althusser,Bernard-Henri Lévy,maitre_eleve,1
+Q184169,Q383751,Louis Althusser,Souleymane Bachir Diagne,maitre_eleve,1
+Q184169,Q44272,Louis Althusser,Michel Foucault,influence,1
+Q184169,Q505296,Louis Althusser,Nicos Poulantzas,influence,1
+Q184169,Q520417,Louis Althusser,Jacques-Alain Miller,influence,1
+Q44272,Q130631,Michel Foucault,Jacques Derrida,influence,1
+Q44272,Q156268,Michel Foucault,Pierre Bourdieu,influence,1
+Q44272,Q1748370,Michel Foucault,Yves Charles Zarka,influence,1
+Q44272,Q184226,Michel Foucault,Gilles Deleuze,influence,1
+Q44272,Q30143889,Michel Foucault,Pierre Raymond,influence,1
+Q44272,Q340234,Michel Foucault,Achille Mbembe,influence,1
+Q44272,Q3763746,Michel Foucault,Éric Alliez,influence,1
+Q1290,Q140694,Blaise Pascal,Alexis de Tocqueville,influence,1
+Q1290,Q247016,Blaise Pascal,André Comte-Sponville,influence,1
+Q1290,Q30143889,Blaise Pascal,Pierre Raymond,influence,1
+Q1290,Q314172,Blaise Pascal,Pierre Duhem,influence,1
+Q1290,Q314189,Blaise Pascal,Léon Chestov,influence,1
+Q1290,Q3386096,Blaise Pascal,Pierre Manent,influence,1
+Q1290,Q42156,Blaise Pascal,Henri Bergson,influence,1
+Q1290,Q434346,Blaise Pascal,Victor Cousin,influence,1
+Q1290,Q47208,Blaise Pascal,Louis-Claude de Saint-Martin,influence,1
+Q1290,Q53449481,Blaise Pascal,Pierre Guenancia,influence,1
+Q1290,Q9047,Blaise Pascal,Gottfried Wilhelm Leibniz,influence,1
+Q1290,Q9068,Blaise Pascal,Voltaire,influence,1
+Q1290,Q951066,Blaise Pascal,Léon Brunschvicg,influence,1
+Q140694,Q160640,Alexis de Tocqueville,Raymond Aron,influence,1
+Q140694,Q380443,Alexis de Tocqueville,Alain Finkielkraut,influence,1
+Q314189,Q193405,Léon Chestov,Emil Cioran,influence,1
+Q314189,Q207359,Léon Chestov,Georges Bataille,influence,1
+Q314189,Q34670,Léon Chestov,Albert Camus,influence,1
+Q42156,Q102377884,Henri Bergson,Joseph Baruzi,maitre_eleve,1
+Q42156,Q154145,Henri Bergson,Gabriel Marcel,influence,1
+Q42156,Q184226,Henri Bergson,Gilles Deleuze,influence,1
+Q42156,Q189564,Henri Bergson,Pierre Teilhard de Chardin,influence,1
+Q42156,Q1898915,Henri Bergson,Albert Thibaudet,maitre_eleve,1
+Q42156,Q193405,Henri Bergson,Emil Cioran,influence,1
+Q42156,Q207359,Henri Bergson,Georges Bataille,influence,1
+Q42156,Q214622,Henri Bergson,Níkos Kazantzákis,influence,1
+Q42156,Q274978,Henri Bergson,Émile Bréhier,maitre_eleve,1
+Q42156,Q27666150,Henri Bergson,Maxime David,maitre_eleve,1
+Q42156,Q3170621,Henri Bergson,Jean Baruzi,influence,1
+Q42156,Q433741,Henri Bergson,Georges Canguilhem,influence,1
+Q42156,Q45723,Henri Bergson,Jacques Maritain,maitre_eleve,1
+Q42156,Q467668,Henri Bergson,Louis Lavelle,maitre_eleve,1
+Q42156,Q573120,Henri Bergson,Jean Wahl,maitre_eleve,1
+Q42156,Q87292,Henri Bergson,Jean Gebser,influence,1
+Q434346,Q1479519,Victor Cousin,Félix Ravaisson,maitre_eleve,1
+Q434346,Q290140,Victor Cousin,Étienne Vacherot,maitre_eleve,1
+Q434346,Q2959720,Victor Cousin,Charles Magloire Bénard,maitre_eleve,1
+Q434346,Q3588744,Victor Cousin,Émile Saisset,maitre_eleve,1
+Q434346,Q55714887,Victor Cousin,Émile Grucker,maitre_eleve,1
+Q434346,Q565381,Victor Cousin,Paul Janet,influence,1
+Q434346,Q5749,Victor Cousin,Pierre-Joseph Proudhon,influence,1
+Q47208,Q184656,Louis-Claude de Saint-Martin,Nicolas Berdiaev,influence,1
+Q47208,Q5371547,Louis-Claude de Saint-Martin,Émile Dantinne,influence,1
+Q47208,Q60176580,Louis-Claude de Saint-Martin,Henri Delaage,influence,1
+Q9047,Q123565,Gottfried Wilhelm Leibniz,Charles Bonnet,influence,1
+Q9047,Q156268,Gottfried Wilhelm Leibniz,Pierre Bourdieu,influence,1
+Q9047,Q164374,Gottfried Wilhelm Leibniz,Pierre Louis Moreau de Maupertuis,influence,1
+Q9047,Q184226,Gottfried Wilhelm Leibniz,Gilles Deleuze,influence,1
+Q9047,Q20724,Gottfried Wilhelm Leibniz,Louis Couturat,influence,1
+Q9047,Q310791,Gottfried Wilhelm Leibniz,Jules Michelet,influence,1
+Q9047,Q327198,Gottfried Wilhelm Leibniz,Albert Lautman,influence,1
+Q9047,Q42156,Gottfried Wilhelm Leibniz,Henri Bergson,influence,1
+Q9047,Q7286,Gottfried Wilhelm Leibniz,Émilie du Châtelet,influence,1
+Q9068,Q294344,Voltaire,Emmanuel-Joseph Sieyès,influence,1
+Q9068,Q448,Voltaire,Denis Diderot,influence,1
+Q9068,Q7286,Voltaire,Émilie du Châtelet,influence,1
+Q951066,Q160640,Léon Brunschvicg,Raymond Aron,maitre_eleve,1
+Q951066,Q212639,Léon Brunschvicg,Maurice Merleau-Ponty,maitre_eleve,1
+Q951066,Q3172934,Léon Brunschvicg,Jean Lacroix,maitre_eleve,1
+Q951066,Q3371882,Léon Brunschvicg,Paul Mouy,maitre_eleve,1
+Q951066,Q467668,Léon Brunschvicg,Louis Lavelle,maitre_eleve,1
+Q951066,Q515633,Léon Brunschvicg,Jean Cavaillès,maitre_eleve,1
+Q951066,Q728489,Léon Brunschvicg,Vladimir Jankélévitch,maitre_eleve,1
+Q503017,Q111050412,Jean-Luc Nancy,Valentin Husson,influence,1
+Q503017,Q2897472,Jean-Luc Nancy,Bernard Baas,influence,1
+Q503017,Q3313749,Jean-Luc Nancy,Mikkel Borch-Jacobsen,maitre_eleve,1
+Q822727,Q117744659,Bernard Stiegler,Anne Alombert,influence,1
+Q1333153,Q3313749,Philippe Lacoue-Labarthe,Mikkel Borch-Jacobsen,maitre_eleve,1
+Q1344799,Q931898,Richard de Saint-Victor,Guillaume d'Auxerre,maitre_eleve,1
+Q931898,Q6265864,Guillaume d'Auxerre,Jean de La Rochelle,maitre_eleve,1
+Q1345582,Q105045773,Gilbert Simondon,Jean-Hugues Barthélémy,influence,1
+Q1345582,Q117744659,Gilbert Simondon,Anne Alombert,influence,1
+Q1345582,Q184226,Gilbert Simondon,Gilles Deleuze,influence,1
+Q1345582,Q322922,Gilbert Simondon,Jacques Ellul,influence,1
+Q1345582,Q822727,Gilbert Simondon,Bernard Stiegler,influence,1
+Q184226,Q30143889,Gilles Deleuze,Pierre Raymond,influence,1
+Q184226,Q311005,Gilles Deleuze,Alain Badiou,influence,1
+Q184226,Q352465,Gilles Deleuze,Félix Guattari,influence,1
+Q184226,Q3763746,Gilles Deleuze,Éric Alliez,influence,1
+Q184226,Q44272,Gilles Deleuze,Michel Foucault,influence,1
+Q184226,Q448427,Gilles Deleuze,Sarah Kofman,influence,1
+Q184226,Q463151,Gilles Deleuze,Pierre Clastres,influence,1
+Q184226,Q644620,Gilles Deleuze,Quentin Meillassoux,influence,1
+Q184226,Q822727,Gilles Deleuze,Bernard Stiegler,influence,1
+Q184226,Q852886,Gilles Deleuze,François Laruelle,influence,1
+Q184226,Q912704,Gilles Deleuze,Brian Massumi,influence,1
+Q184226,Q951460,Gilles Deleuze,François Zourabichvili,influence,1
+Q322922,Q503017,Jacques Ellul,Jean-Luc Nancy,maitre_eleve,1
+Q1345657,Q41568,Marc Antoine Muret,Michel de Montaigne,maitre_eleve,1
+Q41568,Q1290,Michel de Montaigne,Blaise Pascal,influence,1
+Q41568,Q247016,Michel de Montaigne,André Comte-Sponville,influence,1
+Q41568,Q3288822,Michel de Montaigne,Marcel Conche,influence,1
+Q1349785,Q3084656,Jean Beaufret,François Fédier,maitre_eleve,1
+Q13575,Q294344,François Quesnay,Emmanuel-Joseph Sieyès,influence,1
+Q1384603,Q120002825,Jacques Bouveresse,Frédéric Cossutta,maitre_eleve,1
+Q1384603,Q3453681,Jacques Bouveresse,Ruwen Ogien,influence,1
+Q160640,Q1348334,Raymond Aron,Pascal Bruckner,influence,1
+Q160640,Q3166409,Raymond Aron,Jean-Jacques Salomon,maitre_eleve,1
+Q160640,Q3385436,Raymond Aron,Pierre Hassner,maitre_eleve,1
+Q160640,Q3386096,Raymond Aron,Pierre Manent,maitre_eleve,1
+Q160640,Q507014,Raymond Aron,Paul Virilio,maitre_eleve,1
+Q1479519,Q2303850,Félix Ravaisson,Jules Lachelier,influence,1
+Q1479519,Q274969,Félix Ravaisson,Émile Boutroux,maitre_eleve,1
+Q1479519,Q3188708,Félix Ravaisson,Jules Lagneau,maitre_eleve,1
+Q1479519,Q42156,Félix Ravaisson,Henri Bergson,influence,1
+Q2303850,Q274969,Jules Lachelier,Émile Boutroux,maitre_eleve,1
+Q2303850,Q3188708,Jules Lachelier,Jules Lagneau,maitre_eleve,1
+Q2303850,Q42156,Jules Lachelier,Henri Bergson,influence,1
+Q274969,Q1029232,Émile Boutroux,Camille Mélinand,maitre_eleve,1
+Q274969,Q3158533,Émile Boutroux,Jacques Chevalier,maitre_eleve,1
+Q274969,Q42156,Émile Boutroux,Henri Bergson,maitre_eleve,1
+Q274969,Q951066,Émile Boutroux,Léon Brunschvicg,maitre_eleve,1
+Q3188708,Q275003,Jules Lagneau,Alain,influence,1
+Q152388,Q84352,Theodor W. Adorno,André Gorz,influence,1
+Q153034,Q130631,Emmanuel Levinas,Jacques Derrida,influence,1
+Q153034,Q2394646,Emmanuel Levinas,Philippe-Joseph Salazar,maitre_eleve,1
+Q153034,Q2439239,Emmanuel Levinas,Fabrice Hadjadj,influence,1
+Q153034,Q313509,Emmanuel Levinas,Bernard-Henri Lévy,influence,1
+Q153034,Q380443,Emmanuel Levinas,Alain Finkielkraut,influence,1
+Q153034,Q516614,Emmanuel Levinas,Bracha L. Ettinger,influence,1
+Q153034,Q852886,Emmanuel Levinas,François Laruelle,influence,1
+Q153034,Q9364,Emmanuel Levinas,Jean-Paul Sartre,influence,1
+Q9364,Q1348334,Jean-Paul Sartre,Pascal Bruckner,influence,1
+Q9364,Q153034,Jean-Paul Sartre,Emmanuel Levinas,influence,1
+Q9364,Q156268,Jean-Paul Sartre,Pierre Bourdieu,influence,1
+Q9364,Q179109,Jean-Paul Sartre,Roland Barthes,influence,1
+Q9364,Q184226,Jean-Paul Sartre,Gilles Deleuze,influence,1
+Q9364,Q193670,Jean-Paul Sartre,Frantz Fanon,influence,1
+Q9364,Q247016,Jean-Paul Sartre,André Comte-Sponville,influence,1
+Q9364,Q311005,Jean-Paul Sartre,Alain Badiou,influence,1
+Q9364,Q313509,Jean-Paul Sartre,Bernard-Henri Lévy,influence,1
+Q9364,Q34670,Jean-Paul Sartre,Albert Camus,influence,1
+Q9364,Q505296,Jean-Paul Sartre,Nicos Poulantzas,influence,1
+Q9364,Q631466,Jean-Paul Sartre,Benny Lévy,influence,1
+Q9364,Q7197,Jean-Paul Sartre,Simone de Beauvoir,influence,1
+Q9364,Q84352,Jean-Paul Sartre,André Gorz,influence,1
+Q153232,Q201477,Jean Le Rond d'Alembert,Nicolas de Condorcet,influence,1
+Q201477,Q274309,Nicolas de Condorcet,Élisabeth Badinter,influence,1
+Q201477,Q310791,Nicolas de Condorcet,Jules Michelet,influence,1
+Q154145,Q192066,Gabriel Marcel,Paul Ricœur,maitre_eleve,1
+Q154145,Q2977087,Gabriel Marcel,Claude Bruaire,influence,1
+Q192066,Q3290713,Paul Ricœur,Marguerite Léna,maitre_eleve,1
+Q157155,Q380443,Ernest Renan,Alain Finkielkraut,influence,1
+Q157309,Q18692704,Simone Weil,Bérénice Levet,influence,1
+Q157309,Q3351331,Simone Weil,Olivier Rey,influence,1
+Q157309,Q3592370,Simone Weil,Étienne Tassin,influence,1
+Q157309,Q503017,Simone Weil,Jean-Luc Nancy,influence,1
+Q157309,Q7060,Simone Weil,Michel Onfray,influence,1
+Q158030,Q317880,Cornelius Castoriadis,Edgar Morin,influence,1
+Q158030,Q5515822,Cornelius Castoriadis,Gabriel Rockhill,influence,1
+Q317880,Q355237,Edgar Morin,Bruno Latour,influence,1
+Q207359,Q130631,Georges Bataille,Jacques Derrida,influence,1
+Q207359,Q159876,Georges Bataille,Julia Kristeva,influence,1
+Q207359,Q182847,Georges Bataille,Jean Baudrillard,influence,1
+Q207359,Q340234,Georges Bataille,Achille Mbembe,influence,1
+Q207359,Q44272,Georges Bataille,Michel Foucault,influence,1
+Q207359,Q503017,Georges Bataille,Jean-Luc Nancy,influence,1
+Q295393,Q182847,Marcel Mauss,Jean Baudrillard,influence,1
+Q295393,Q27666150,Marcel Mauss,Maxime David,maitre_eleve,1
+Q15975,Q140694,Montesquieu,Alexis de Tocqueville,influence,1
+Q15975,Q15948,Montesquieu,Émile Durkheim,influence,1
+Q15975,Q160640,Montesquieu,Raymond Aron,influence,1
+Q162597,Q1376734,Henri Lefebvre,Pierre-André Taguieff,maitre_eleve,1
+Q164374,Q7286,Pierre Louis Moreau de Maupertuis,Émilie du Châtelet,maitre_eleve,1
+Q7286,Q274309,Émilie du Châtelet,Élisabeth Badinter,influence,1
+Q1685382,Q28890047,Jean Bollack,Jean-François Balaudé,maitre_eleve,1
+Q1685382,Q520471,Jean Bollack,André Laks,maitre_eleve,1
+Q1712243,Q517390,Julien Freund,Chantal Delsol,influence,1
+Q171969,Q5715809,Georges Cuvier,Henric Sanielevici,influence,1
+Q179109,Q1348334,Roland Barthes,Pascal Bruckner,influence,1
+Q179109,Q159876,Roland Barthes,Julia Kristeva,influence,1
+Q179109,Q182847,Roland Barthes,Jean Baudrillard,influence,1
+Q179109,Q2394646,Roland Barthes,Philippe-Joseph Salazar,maitre_eleve,1
+Q181707,Q2849286,Charles Fourier,Ange Guépin,influence,1
+Q181707,Q5749,Charles Fourier,Pierre-Joseph Proudhon,influence,1
+Q5749,Q27645,Pierre-Joseph Proudhon,Mikhaïl Bakounine,influence,1
+Q5749,Q3172934,Pierre-Joseph Proudhon,Jean Lacroix,influence,1
+Q5749,Q5752,Pierre-Joseph Proudhon,Pierre Kropotkine,influence,1
+Q5749,Q7243,Pierre-Joseph Proudhon,Léon Tolstoï,influence,1
+Q183509,Q444852,Ilya Prigogine,Isabelle Stengers,influence,1
+Q311005,Q547086,Alain Badiou,Tristan Garcia,influence,1
+Q311005,Q5515822,Alain Badiou,Gabriel Rockhill,influence,1
+Q311005,Q644620,Alain Badiou,Quentin Meillassoux,influence,1
+Q352465,Q184226,Félix Guattari,Gilles Deleuze,influence,1
+Q352465,Q3763746,Félix Guattari,Éric Alliez,influence,1
+Q352465,Q444852,Félix Guattari,Isabelle Stengers,influence,1
+Q352465,Q463151,Félix Guattari,Pierre Clastres,influence,1
+Q352465,Q912704,Félix Guattari,Brian Massumi,influence,1
+Q188663,Q9191,Marin Mersenne,René Descartes,influence,1
+Q9191,Q1290,René Descartes,Blaise Pascal,influence,1
+Q9191,Q1388233,René Descartes,François Poullain de La Barre,influence,1
+Q9191,Q18197541,René Descartes,René Fédé,maitre_eleve,1
+Q9191,Q188663,René Descartes,Marin Mersenne,influence,1
+Q9191,Q2716613,René Descartes,Ferdinand Alquié,influence,1
+Q9191,Q274309,René Descartes,Élisabeth Badinter,influence,1
+Q9191,Q275003,René Descartes,Alain,influence,1
+Q9191,Q309818,René Descartes,Nicolas Malebranche,influence,1
+Q9191,Q324932,René Descartes,Lucien Lévy-Bruhl,influence,1
+Q9191,Q35802,René Descartes,Baruch Spinoza,influence,1
+Q9191,Q42156,René Descartes,Henri Bergson,influence,1
+Q9191,Q433741,René Descartes,Georges Canguilhem,influence,1
+Q9191,Q53449481,René Descartes,Pierre Guenancia,influence,1
+Q9191,Q644620,René Descartes,Quentin Meillassoux,influence,1
+Q9191,Q9047,René Descartes,Gottfried Wilhelm Leibniz,influence,1
+Q192315,Q375438,Pierre Gassendi,François Bernier,maitre_eleve,1
+Q192315,Q9047,Pierre Gassendi,Gottfried Wilhelm Leibniz,influence,1
+Q193670,Q340234,Frantz Fanon,Achille Mbembe,influence,1
+Q1986444,Q229264,Nicolas Antoine Boulanger,Georges-Louis Leclerc de Buffon,influence,1
+Q229264,Q433741,Georges-Louis Leclerc de Buffon,Georges Canguilhem,influence,1
+Q200639,Q822727,Paul Valéry,Bernard Stiegler,influence,1
+Q201221,Q27645,Alexandre Herzen,Mikhaïl Bakounine,influence,1
+Q27645,Q5752,Mikhaïl Bakounine,Pierre Kropotkine,influence,1
+Q27645,Q79969,Mikhaïl Bakounine,Emma Goldman,influence,1
+Q310791,Q290140,Jules Michelet,Étienne Vacherot,maitre_eleve,1
+Q310791,Q2959720,Jules Michelet,Charles Magloire Bénard,maitre_eleve,1
+Q2027982,Q3419113,Charles Secrétan,Raoul Allier,influence,1
+Q2027982,Q6985771,Charles Secrétan,Frank Abauzit,influence,1
+Q203674,Q184226,Pierre Klossowski,Gilles Deleuze,influence,1
+Q208230,Q42156,Claude Bernard,Henri Bergson,influence,1
+Q208230,Q433741,Claude Bernard,Georges Canguilhem,influence,1
+Q212639,Q1345582,Maurice Merleau-Ponty,Gilbert Simondon,influence,1
+Q212639,Q156268,Maurice Merleau-Ponty,Pierre Bourdieu,influence,1
+Q212639,Q18692704,Maurice Merleau-Ponty,Bérénice Levet,influence,1
+Q212639,Q2602418,Maurice Merleau-Ponty,Yvonne Picard,maitre_eleve,1
+Q212639,Q263201,Maurice Merleau-Ponty,Monique Wittig,influence,1
+Q212639,Q317880,Maurice Merleau-Ponty,Edgar Morin,influence,1
+Q212639,Q3592370,Maurice Merleau-Ponty,Étienne Tassin,influence,1
+Q212639,Q373036,Maurice Merleau-Ponty,Claude Lefort,influence,1
+Q212639,Q44272,Maurice Merleau-Ponty,Michel Foucault,influence,1
+Q212639,Q507014,Maurice Merleau-Ponty,Paul Virilio,maitre_eleve,1
+Q373036,Q2093915,Claude Lefort,Pierre Rosanvallon,influence,1
+Q373036,Q3123686,Claude Lefort,Géraldine Muhlmann,influence,1
+Q373036,Q3312923,Claude Lefort,Miguel Abensour,influence,1
+Q373036,Q3592370,Claude Lefort,Étienne Tassin,influence,1
+Q214816,Q9068,Pierre Bayle,Voltaire,influence,1
+Q220856,Q2577106,Charles Renouvier,Octave Hamelin,maitre_eleve,1
+Q220856,Q3419113,Charles Renouvier,Raoul Allier,influence,1
+Q2577106,Q295393,Octave Hamelin,Marcel Mauss,maitre_eleve,1
+Q221303,Q294344,Anne Robert Jacques Turgot,Emmanuel-Joseph Sieyès,influence,1
+Q22662,Q3102352,René Maurice Fréchet,Georges Bouligand,maitre_eleve,1
+Q2292575,Q1772423,Pierre Gilles,Georges d'Armagnac,maitre_eleve,1
+Q2412465,Q3364970,Jean de Coras,Pardoux Duprat,maitre_eleve,1
+Q25320,Q7367176,Paul Langevin,Edmond Bauer,maitre_eleve,1
+Q2606914,Q2839759,Alfred Fouillée,Alphonse Darlu,maitre_eleve,1
+Q2839759,Q20724,Alphonse Darlu,Louis Couturat,maitre_eleve,1
+Q2839759,Q3570731,Alphonse Darlu,Xavier Léon,maitre_eleve,1
+Q2839759,Q6795786,Alphonse Darlu,Maximilien Winter,maitre_eleve,1
+Q2839759,Q840630,Alphonse Darlu,Élie Halévy,maitre_eleve,1
+Q2839759,Q951066,Alphonse Darlu,Léon Brunschvicg,maitre_eleve,1
+Q264918,Q2589859,Arthur de Gobineau,Georges Vacher de Lapouge,influence,1
+Q267825,Q317554,Guillaume de Champeaux,Hugues de Saint-Victor,maitre_eleve,1
+Q267825,Q4295,Guillaume de Champeaux,Pierre Abélard,maitre_eleve,1
+Q317554,Q1344799,Hugues de Saint-Victor,Richard de Saint-Victor,maitre_eleve,1
+Q317554,Q372888,Hugues de Saint-Victor,Clarembaud d'Arras,maitre_eleve,1
+Q4295,Q4313,Pierre Abélard,Alain de Lille,maitre_eleve,1
+Q270800,Q1345582,Gaston Bachelard,Gilbert Simondon,influence,1
+Q270800,Q158030,Gaston Bachelard,Cornelius Castoriadis,maitre_eleve,1
+Q270800,Q179109,Gaston Bachelard,Roland Barthes,influence,1
+Q270800,Q184169,Gaston Bachelard,Louis Althusser,influence,1
+Q270800,Q20903300,Gaston Bachelard,Michel Adam,maitre_eleve,1
+Q270800,Q263730,Gaston Bachelard,Alejandro Jodorowsky,maitre_eleve,1
+Q270800,Q274319,Gaston Bachelard,Édouard Glissant,maitre_eleve,1
+Q270800,Q30143889,Gaston Bachelard,Pierre Raymond,influence,1
+Q270800,Q433741,Gaston Bachelard,Georges Canguilhem,influence,1
+Q270800,Q44272,Gaston Bachelard,Michel Foucault,influence,1
+Q270800,Q764300,Gaston Bachelard,Dominique Lecourt,influence,1
+Q2716613,Q184226,Ferdinand Alquié,Gilles Deleuze,influence,1
+Q272119,Q294344,Étienne Bonnot de Condillac,Emmanuel-Joseph Sieyès,influence,1
+Q272119,Q345815,Étienne Bonnot de Condillac,Pierre Laromiguière,maitre_eleve,1
+Q272119,Q351691,Étienne Bonnot de Condillac,Antoine Destutt de Tracy,maitre_eleve,1
+Q272119,Q382582,Étienne Bonnot de Condillac,Maine de Biran,maitre_eleve,1
+Q345815,Q3174547,Pierre Laromiguière,Jean Saphary,maitre_eleve,1
+Q345815,Q434346,Pierre Laromiguière,Victor Cousin,maitre_eleve,1
+Q351691,Q345815,Antoine Destutt de Tracy,Pierre Laromiguière,influence,1
+Q2743421,Q355237,Étienne Souriau,Bruno Latour,influence,1
+Q2743421,Q47157505,Étienne Souriau,André Giovanni,maitre_eleve,1
+Q274358,Q160640,Édouard Le Roy,Raymond Aron,maitre_eleve,1
+Q3158533,Q3172934,Jacques Chevalier,Jean Lacroix,maitre_eleve,1
+Q3158533,Q351359,Jacques Chevalier,Emmanuel Mounier,maitre_eleve,1
+Q3158533,Q551761,Jacques Chevalier,Jean Guitton,maitre_eleve,1
+Q274978,Q212639,Émile Bréhier,Maurice Merleau-Ponty,maitre_eleve,1
+Q3308844,Q51954763,Michel Alexandre,Monette Martinet,maitre_eleve,1
+Q3592076,Q130631,Étienne Borne,Jacques Derrida,maitre_eleve,1
+Q3592076,Q51409458,Étienne Borne,Jean-Claude Margolin,maitre_eleve,1
+Q275500,Q310777,Jean Buridan,Nicole Oresme,maitre_eleve,1
+Q5752,Q7243,Pierre Kropotkine,Léon Tolstoï,influence,1
+Q5752,Q79969,Pierre Kropotkine,Emma Goldman,influence,1
+Q2788053,Q2256564,Augustin Mansion,Bernard de Give,maitre_eleve,1
+Q281179,Q744014,Jean de Gerson,Nicolas de Clamanges,maitre_eleve,1
+Q2820977,Q55978606,Abdelaziz Benabdallah,Mohamed b. A. Benchekroun,maitre_eleve,1
+Q2821183,Q156268,Abdelmalek Sayad,Pierre Bourdieu,influence,1
+Q2821533,Q270800,Abel Rey,Gaston Bachelard,maitre_eleve,1
+Q282280,Q184656,Vladimir Soloviev,Nicolas Berdiaev,influence,1
+Q282280,Q332535,Vladimir Soloviev,Sergueï Boulgakov,influence,1
+Q282280,Q354504,Vladimir Soloviev,Alexandre Kojève,influence,1
+Q332535,Q184656,Sergueï Boulgakov,Nicolas Berdiaev,influence,1
+Q332535,Q551761,Sergueï Boulgakov,Jean Guitton,influence,1
+Q354504,Q160640,Alexandre Kojève,Raymond Aron,maitre_eleve,1
+Q354504,Q207359,Alexandre Kojève,Georges Bataille,influence,1
+Q354504,Q212639,Alexandre Kojève,Maurice Merleau-Ponty,maitre_eleve,1
+Q354504,Q2602418,Alexandre Kojève,Yvonne Picard,maitre_eleve,1
+Q354504,Q540407,Alexandre Kojève,Jean Hyppolite,maitre_eleve,1
+Q354504,Q77144,Alexandre Kojève,Leo Strauss,influence,1
+Q2851009,Q15430808,Anne Cauquelin,Olivier Auber,influence,1
+Q2851084,Q20933558,Anne Fagot-Largeault,Marie-Hélène Parizeau,maitre_eleve,1
+Q2853788,Q713601,Antoine Charma,Joachim Menant,maitre_eleve,1
+Q28918,Q432690,Luce Irigaray,Catherine Malabou,influence,1
+Q28918,Q5515822,Luce Irigaray,Gabriel Rockhill,maitre_eleve,1
+Q289478,Q2849286,Étienne Cabet,Ange Guépin,influence,1
+Q289739,Q15407141,Étienne Gilson,Yves Floucat,influence,1
+Q289739,Q467015,Étienne Gilson,Henry Corbin,maitre_eleve,1
+Q467015,Q2965357,Henry Corbin,Christian Jambet,maitre_eleve,1
+Q467015,Q5941667,Henry Corbin,Christian Bonaud,influence,1
+Q2897678,Q322922,Bernard Charbonneau,Jacques Ellul,influence,1
+Q290227,Q124743834,Étienne de La Boétie,Louis de Diesbach,influence,1
+Q290227,Q3312923,Étienne de La Boétie,Miguel Abensour,influence,1
+Q294100,Q9047,Jacques-Bénigne Bossuet,Gottfried Wilhelm Leibniz,influence,1
+Q297435,Q267825,Roscelin de Compiègne,Guillaume de Champeaux,maitre_eleve,1
+Q297435,Q4295,Roscelin de Compiègne,Pierre Abélard,maitre_eleve,1
+Q298075,Q182847,Guy Debord,Jean Baudrillard,influence,1
+Q298075,Q322922,Guy Debord,Jacques Ellul,influence,1
+Q3027018,Q3035404,Didier Franck,Dominique Pradelle,influence,1
+Q3055498,Q184226,Raymond Ruyer,Gilles Deleuze,influence,1
+Q3069070,Q3105614,Fernand Brunner,Gilbert Boss,maitre_eleve,1
+Q309818,Q35802,Nicolas Malebranche,Baruch Spinoza,influence,1
+Q309818,Q47208,Nicolas Malebranche,Louis-Claude de Saint-Martin,influence,1
+Q309818,Q82049,Nicolas Malebranche,George Berkeley,influence,1
+Q309818,Q9047,Nicolas Malebranche,Gottfried Wilhelm Leibniz,influence,1
+Q309818,Q9068,Nicolas Malebranche,Voltaire,influence,1
+Q35802,Q184169,Baruch Spinoza,Louis Althusser,influence,1
+Q35802,Q184226,Baruch Spinoza,Gilles Deleuze,influence,1
+Q35802,Q247016,Baruch Spinoza,André Comte-Sponville,influence,1
+Q35802,Q275003,Baruch Spinoza,Alain,influence,1
+Q35802,Q289333,Baruch Spinoza,Étienne Balibar,influence,1
+Q35802,Q2965608,Baruch Spinoza,Christian Ruby,influence,1
+Q35802,Q314189,Baruch Spinoza,Léon Chestov,influence,1
+Q35802,Q3312923,Baruch Spinoza,Miguel Abensour,influence,1
+Q35802,Q42156,Baruch Spinoza,Henri Bergson,influence,1
+Q35802,Q448,Baruch Spinoza,Denis Diderot,influence,1
+Q35802,Q7060,Baruch Spinoza,Michel Onfray,influence,1
+Q35802,Q77144,Baruch Spinoza,Leo Strauss,influence,1
+Q35802,Q9047,Baruch Spinoza,Gottfried Wilhelm Leibniz,influence,1
+Q35802,Q951460,Baruch Spinoza,François Zourabichvili,influence,1
+Q82049,Q42156,George Berkeley,Henri Bergson,influence,1
+Q309854,Q28105192,Joseph de Maistre,Dimitris Michalopoulos,influence,1
+Q3098636,Q2977201,Jacques Rohault,Claude Clerselier,maitre_eleve,1
+Q3098636,Q3507055,Jacques Rohault,Sylvain Leroy,maitre_eleve,1
+Q3106259,Q542992,Gilles Gaston Granger,Pascal Engel,maitre_eleve,1
+Q3106259,Q66256426,Gilles Gaston Granger,Dominique Raynaud,influence,1
+Q3124002,Q1755295,Gérard Granel,Robert Redeker,maitre_eleve,1
+Q3124002,Q822727,Gérard Granel,Bernard Stiegler,influence,1
+Q3131573,Q52723313,Henri Marion,Paulin Malapert,maitre_eleve,1
+Q313379,Q1376734,Algirdas Julien Greimas,Pierre-André Taguieff,maitre_eleve,1
+Q313581,Q41590,Nicolae Iorga,Mircea Eliade,influence,1
+Q41590,Q602192,Mircea Eliade,Ioan Petru Culianu,maitre_eleve,1
+Q34670,Q1348334,Albert Camus,Pascal Bruckner,influence,1
+Q34670,Q179109,Albert Camus,Roland Barthes,influence,1
+Q315210,Q44272,Maurice Blanchot,Michel Foucault,influence,1
+Q315210,Q503017,Maurice Blanchot,Jean-Luc Nancy,influence,1
+Q315372,Q3763746,Gabriel Tarde,Éric Alliez,influence,1
+Q3157543,Q1457834,Jacob Gordin,André Neher,maitre_eleve,1
+Q3157543,Q153034,Jacob Gordin,Emmanuel Levinas,maitre_eleve,1
+Q351359,Q322922,Emmanuel Mounier,Jacques Ellul,influence,1
+Q551761,Q184169,Jean Guitton,Louis Althusser,maitre_eleve,1
+Q3158638,Q775989,Jacques Darriulat,Raphaël Enthoven,maitre_eleve,1
+Q3165157,Q156268,Jean-Claude Passeron,Pierre Bourdieu,influence,1
+Q3165548,Q3035404,Jean-François Courtine,Dominique Pradelle,influence,1
+Q3166708,Q2439239,Jean-Louis Chrétien,Fabrice Hadjadj,influence,1
+Q316674,Q12718,Louis de Bonald,Auguste Comte,influence,1
+Q316674,Q15948,Louis de Bonald,Émile Durkheim,influence,1
+Q316674,Q334973,Louis de Bonald,Félicité de La Mennais,influence,1
+Q3170058,Q1684891,Jean-Toussaint Desanti,Jean-Gérard Bursztein,maitre_eleve,1
+Q3170058,Q184169,Jean-Toussaint Desanti,Louis Althusser,maitre_eleve,1
+Q3170058,Q3035404,Jean-Toussaint Desanti,Dominique Pradelle,influence,1
+Q3170058,Q44272,Jean-Toussaint Desanti,Michel Foucault,influence,1
+Q3170058,Q93226324,Jean-Toussaint Desanti,Vincent Jullien,influence,1
+Q3170621,Q467015,Jean Baruzi,Henry Corbin,maitre_eleve,1
+Q318580,Q281179,Pierre d'Ailly,Jean de Gerson,maitre_eleve,1
+Q318580,Q744014,Pierre d'Ailly,Nicolas de Clamanges,maitre_eleve,1
+Q319243,Q30143889,Alexandre Koyré,Pierre Raymond,influence,1
+Q319243,Q354504,Alexandre Koyré,Alexandre Kojève,influence,1
+Q321390,Q3109731,Adam du Petit-Pont,Godefroy de Saint-Victor,maitre_eleve,1
+Q323245,Q315372,Antoine-Augustin Cournot,Gabriel Tarde,influence,1
+Q3262383,Q3386096,Louis Jugnet,Pierre Manent,maitre_eleve,1
+Q3265565,Q7060,Lucien Jerphagnon,Michel Onfray,influence,1
+Q3271303,Q327198,Léon Robin,Albert Lautman,influence,1
+Q3288822,Q247016,Marcel Conche,André Comte-Sponville,influence,1
+Q3309626,Q3035404,Michel Fichant,Dominique Pradelle,influence,1
+Q3311076,Q517390,Michel Villey,Chantal Delsol,influence,1
+Q331856,Q19918316,Josef Hoëné-Wronski,Lazare Auger,maitre_eleve,1
+Q3339958,Q323245,Nicolas-François Canard,Antoine-Augustin Cournot,influence,1
+Q334965,Q3172934,Charles Péguy,Jean Lacroix,influence,1
+Q334965,Q380443,Charles Péguy,Alain Finkielkraut,influence,1
+Q3369952,Q775989,Patrick Wotling,Raphaël Enthoven,maitre_eleve,1
+Q3372373,Q2093915,Paul Vignaux,Pierre Rosanvallon,influence,1
+Q3385968,Q27075250,Pierre Livet,Jean Dubray,maitre_eleve,1
+Q3426759,Q158030,René Poirier,Cornelius Castoriadis,maitre_eleve,1
+Q3434946,Q3507055,Robert Desgabets,Sylvain Leroy,maitre_eleve,1
+Q3440020,Q192066,Roland Dalbiez,Paul Ricœur,maitre_eleve,1
+Q351318,Q456301,Eugène Dupréel,Chaïm Perelman,influence,1
+Q456301,Q1493020,Chaïm Perelman,Michel Meyer,maitre_eleve,1
+Q353668,Q432077,Guillaume Budé,François Douaren,maitre_eleve,1
+Q540407,Q130631,Jean Hyppolite,Jacques Derrida,maitre_eleve,1
+Q540407,Q184169,Jean Hyppolite,Louis Althusser,maitre_eleve,1
+Q540407,Q184226,Jean Hyppolite,Gilles Deleuze,influence,1
+Q540407,Q44272,Jean Hyppolite,Michel Foucault,influence,1
+Q77144,Q3385436,Leo Strauss,Pierre Hassner,maitre_eleve,1
+Q77144,Q5133019,Leo Strauss,Clifford Orwin,influence,1
+Q77144,Q664619,Leo Strauss,Rémi Brague,influence,1
+Q3557194,Q16027347,Victor Brochard,Auguste Diès,maitre_eleve,1
+Q3557194,Q951066,Victor Brochard,Léon Brunschvicg,maitre_eleve,1
+Q356513,Q1066534,Jacques Lefèvre d'Étaples,Charles de Bovelles,maitre_eleve,1
+Q356572,Q3298687,François Vatable,Mathieu Béroalde,maitre_eleve,1
+Q356572,Q948156,François Vatable,Guillaume Postel,maitre_eleve,1
+Q448,Q274309,Denis Diderot,Élisabeth Badinter,influence,1
+Q448,Q3592370,Denis Diderot,Étienne Tassin,influence,1
+Q448,Q712946,Denis Diderot,Jacques Barzun,influence,1
+Q3588560,Q5715809,Émile Hennequin,Henric Sanielevici,influence,1
+Q364310,Q3172934,Maurice Blondel,Jean Lacroix,influence,1
+Q364310,Q3370495,Maurice Blondel,Paul Archambault,maitre_eleve,1
+Q364456,Q184226,Michel Serres,Gilles Deleuze,influence,1
+Q364456,Q355237,Michel Serres,Bruno Latour,influence,1
+Q370389,Q130631,Louis Marin,Jacques Derrida,influence,1
+Q37327,Q311005,Samuel Beckett,Alain Badiou,influence,1
+Q376124,Q2853947,Pierre de La Ramée,Antoine Fouquelin,maitre_eleve,1
+Q376124,Q7090119,Pierre de La Ramée,Omer Talon,maitre_eleve,1
+Q3934098,Q9047,Jean Henri Boecler,Gottfried Wilhelm Leibniz,maitre_eleve,1
+Q45723,Q126002770,Jacques Maritain,André Goupil-Vardon,maitre_eleve,1
+Q45723,Q15407141,Jacques Maritain,Yves Floucat,influence,1
+Q45723,Q15732338,Jacques Maritain,Roger Verneaux,maitre_eleve,1
+Q45723,Q2439239,Jacques Maritain,Fabrice Hadjadj,influence,1
+Q45723,Q72790,Jacques Maritain,Victoria Ocampo,influence,1
+Q467668,Q154145,Louis Lavelle,Gabriel Marcel,influence,1
+Q467668,Q20903300,Louis Lavelle,Michel Adam,maitre_eleve,1
+Q573120,Q158030,Jean Wahl,Cornelius Castoriadis,maitre_eleve,1
+Q573120,Q184226,Jean Wahl,Gilles Deleuze,influence,1
+Q573120,Q2602418,Jean Wahl,Yvonne Picard,maitre_eleve,1
+Q573120,Q274319,Jean Wahl,Édouard Glissant,maitre_eleve,1
+Q55714887,Q282132,Émile Grucker,Charles Andler,maitre_eleve,1
+Q43939,Q569607,Anselme de Cantorbéry,Anselme de Laon,maitre_eleve,1
+Q43939,Q9047,Anselme de Cantorbéry,Gottfried Wilhelm Leibniz,influence,1
+Q43939,Q9191,Anselme de Cantorbéry,René Descartes,influence,1
+Q569607,Q267825,Anselme de Laon,Guillaume de Champeaux,maitre_eleve,1
+Q569607,Q583119,Anselme de Laon,Gilbert de La Porrée,maitre_eleve,1
+Q453365,Q1244262,Amaury de Chartres,David de Dinant,maitre_eleve,1
+Q467470,Q3592370,Jacques Rancière,Étienne Tassin,influence,1
+Q467470,Q5515822,Jacques Rancière,Gabriel Rockhill,influence,1
+Q468097,Q117005826,Désiré-Joseph Mercier,Théodore Fontaine,maitre_eleve,1
+Q474107,Q520471,Pierre Aubenque,André Laks,maitre_eleve,1
+Q496850,Q123382,René Guénon,Frithjof Schuon,influence,1
+Q496850,Q123413,René Guénon,Titus Burckhardt,influence,1
+Q496850,Q3170848,René Guénon,Jean Borella,influence,1
+Q496850,Q41590,René Guénon,Mircea Eliade,influence,1
+Q513448,Q505296,Lucien Goldmann,Nicos Poulantzas,influence,1
+Q51391017,Q106632503,Jean-Louis Gardies,Jean-Claude Dumoncel,maitre_eleve,1
+Q515633,Q30143889,Jean Cavaillès,Pierre Raymond,influence,1
+Q515633,Q540407,Jean Cavaillès,Jean Hyppolite,influence,1
+Q523113,Q4313,Bernard Silvestre,Alain de Lille,maitre_eleve,1
+Q529302,Q435006,Fulbert de Chartres,Bérenger de Tours,maitre_eleve,1
+Q537924,Q7060,Raoul Vaneigem,Michel Onfray,influence,1
+Q54932207,Q3171013,Georges Bastide,Jean Brun,maitre_eleve,1
+Q55018249,Q568497,Samuel Bochart,Pierre-Daniel Huet,maitre_eleve,1
+Q568497,Q7192119,Pierre-Daniel Huet,Pierre Cally,maitre_eleve,1
+Q55553912,Q192315,Philibert Fezaye,Pierre Gassendi,maitre_eleve,1
+Q55712954,Q212639,Jean Laporte,Maurice Merleau-Ponty,maitre_eleve,1
+Q583119,Q4313,Gilbert de La Porrée,Alain de Lille,maitre_eleve,1
+Q7243,Q184656,Léon Tolstoï,Nicolas Berdiaev,influence,1
+Q7243,Q214622,Léon Tolstoï,Níkos Kazantzákis,influence,1
+Q7243,Q314189,Léon Tolstoï,Léon Chestov,influence,1
+Q7243,Q332535,Léon Tolstoï,Sergueï Boulgakov,influence,1
+Q601475,Q184226,Maurice de Gandillac,Gilles Deleuze,influence,1
+Q601482,Q3265723,Georges Politzer,Lucien Sève,influence,1
+Q60887,Q190302,Jeremy Bentham,Claude-Adrien Helvétius,influence,1
+Q610255,Q852886,Michel Henry,François Laruelle,influence,1
+Q6171210,Q1161507,Jean Molino,Jean-Jacques Nattiez,maitre_eleve,1
+Q631466,Q23926326,Benny Lévy,Gilles Hanus,maitre_eleve,1
+Q6527,Q130631,Jean-Jacques Rousseau,Jacques Derrida,influence,1
+Q6527,Q263201,Jean-Jacques Rousseau,Monique Wittig,influence,1
+Q6527,Q27645,Jean-Jacques Rousseau,Mikhaïl Bakounine,influence,1
+Q6527,Q294344,Jean-Jacques Rousseau,Emmanuel-Joseph Sieyès,influence,1
+Q6527,Q47208,Jean-Jacques Rousseau,Louis-Claude de Saint-Martin,influence,1
+Q6527,Q551894,Jean-Jacques Rousseau,René-Louis de Girardin,influence,1
+Q6527,Q5749,Jean-Jacques Rousseau,Pierre-Joseph Proudhon,influence,1
+Q6527,Q7243,Jean-Jacques Rousseau,Léon Tolstoï,influence,1
+Q6527,Q939629,Jean-Jacques Rousseau,Dimitri Kitsikis,influence,1
+Q658109,Q372888,Thierry de Chartres,Clarembaud d'Arras,maitre_eleve,1
+Q658109,Q4313,Thierry de Chartres,Alain de Lille,maitre_eleve,1
+Q678163,Q156268,Henri Gouhier,Pierre Bourdieu,maitre_eleve,1
+Q678163,Q158030,Henri Gouhier,Cornelius Castoriadis,maitre_eleve,1
+Q705666,Q82934,Pierre Jean Georges Cabanis,Claude-Henri de Rouvroy de Saint-Simon,influence,1
+Q82934,Q12718,Claude-Henri de Rouvroy de Saint-Simon,Auguste Comte,maitre_eleve,1
+Q82934,Q5749,Claude-Henri de Rouvroy de Saint-Simon,Pierre-Joseph Proudhon,influence,1
+Q82934,Q809420,Claude-Henri de Rouvroy de Saint-Simon,Prosper Enfantin,influence,1
+Q707285,Q3387795,Jacques Cujas,Pierre du Faur de Saint-Jory,maitre_eleve,1
+Q708473,Q298075,Isidore Isou,Guy Debord,maitre_eleve,1
+Q710052,Q160640,Célestin Bouglé,Raymond Aron,maitre_eleve,1
+Q710052,Q686084,Célestin Bouglé,Marcel Déat,maitre_eleve,1
+Q713743,Q34670,Jean Grenier,Albert Camus,influence,1
+Q7197,Q263201,Simone de Beauvoir,Monique Wittig,influence,1
+Q7197,Q274309,Simone de Beauvoir,Élisabeth Badinter,influence,1
+Q7197,Q34670,Simone de Beauvoir,Albert Camus,influence,1
+Q728489,Q1348334,Vladimir Jankélévitch,Pascal Bruckner,influence,1
+Q728489,Q1871956,Vladimir Jankélévitch,Louis Sala-Molins,maitre_eleve,1
+Q728489,Q20903300,Vladimir Jankélévitch,Michel Adam,maitre_eleve,1
+Q728489,Q317880,Vladimir Jankélévitch,Edgar Morin,influence,1
+Q728489,Q507014,Vladimir Jankélévitch,Paul Virilio,maitre_eleve,1
+Q728489,Q541807,Vladimir Jankélévitch,Xavier Tilliette,maitre_eleve,1
+Q81082,Q30143889,Henri Poincaré,Pierre Raymond,influence,1
+Q817484,Q193405,Benjamin Fondane,Emil Cioran,influence,1
+Q826272,Q583119,Bernard de Chartres,Gilbert de La Porrée,maitre_eleve,1
+Q826272,Q615260,Bernard de Chartres,Guillaume de Conches,maitre_eleve,1
+Q919044,Q294572,Bénédict Morel,Gustave Le Bon,influence,1
+Q965524,Q434346,Pierre-Paul Royer-Collard,Victor Cousin,maitre_eleve,1
+Q972152,Q44272,Pierre Hadot,Michel Foucault,influence,1
